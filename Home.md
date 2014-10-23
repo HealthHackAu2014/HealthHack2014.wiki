@@ -1,3 +1,7 @@
-Welcome to the HealthHack2014 wiki!
+### Instructions
 
-This is a test editing. It works!!
+1. Create a link in the list below to a page for your team
+2. Click on the new link, edit this page and copy paste the [Team Page Template](https://raw.github.com/HealthHackAu/HealthHack2014/master/project_template.md) into it
+3. Customise!
+
++ [[Sample Team Page]]
