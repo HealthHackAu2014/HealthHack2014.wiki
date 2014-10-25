@@ -16,6 +16,9 @@ A frequent task in clinical genetics and genetics research is the tracking of cl
 
 The Solution
 -----------
+ __             __   __                  
+|__)  /\  |\ | /  \ |__)  /\   |\/|  /\  
+|    /~~\ | \| \__/ |  \ /~~\  |  | /~~\
 
 A prototype tool which will allow researchers and clinicians to compile pedigree drawings and export the diagram information in a standard file format. The tool is easy to use and integrate into existing frameworks.
 - In line with pedigree drawing conventions
