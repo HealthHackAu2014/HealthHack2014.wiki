@@ -20,3 +20,4 @@
 
 + [[Viewing the NHMRC funding landscape]]
 + [[Epilepsy Visualisation Tool]]
++ [[VLSCI Bioinformatics Pipeline]]
