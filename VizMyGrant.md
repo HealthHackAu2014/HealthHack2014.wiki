@@ -15,7 +15,7 @@ A developer with skills around .Net and SQL databases. Also dabbles in chef, nod
 
 A user experience designer/researcher who should be at home writing up her Masters. Manages the LinkedIn group 'Designing for Health in Australia'... come and talk about making healthcare better through design!
 
-**Iulian Stefanica[https://www.linkedin.com/in/stefanicai] ([@stefanicai](https://www.linkedin.com/in/stefanicai))**
+**[Iulian Stefanica](https://www.linkedin.com/in/stefanicai) ([@stefanicai](https://www.linkedin.com/in/stefanicai))**
 
 Frontend/backend (Java) developer who should be sleeping now! Founder of researchyo.com and deezey.com
 
