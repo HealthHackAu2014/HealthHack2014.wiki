@@ -6,10 +6,10 @@ Use this as a template for your team's page.
 Team name & bio
 -----
 
-Clare Coleman - Problem Owner
-Belinda Bennetts
-Rachel Bunder
-Marzieh Morovatpasand
+* Clare Coleman - Problem Owner
+* Belinda Bennetts
+* Rachel Bunder
+* Marzieh Morovatpasand
 
 
 The Problem
