@@ -1,12 +1,11 @@
-Team project template
+Team Name
 ============
 
-Use this as a template for your team's page.
+People:
 
-Team name & bio
------
+**Scott Ritchie**
 
-List of your team members and your assorted superpowers.
+A Ph.D. student in the life sciences who works on Bioinformatics problems. He has a background in computer science, and data analysis. He is also interested in data visualisation. 
 
 
 The Problem
@@ -33,7 +32,7 @@ Links to datasets used.
 Links
 -----
 
-+ Link to [github repository](http://example.com)
++ Link to [github repository](https://github.com/seenya/HealthHack-ResearchFunding)
 + Link to [running examples](http://example.com) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
