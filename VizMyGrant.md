@@ -34,9 +34,10 @@ Maps, society, environment and participatory technology.
 about.me/fred.michna
 @fredmichna
 
-**Marguerite Evans-Galea**
+**[Marguerite Evans-Galea](https://www.linkedin.com/in/margueriteevansgalea)**
 
 Biomedical researcher developing therapies and biomarkers for neurodegenerative disease. Advocate for science and research, and also the research workforce: examining issues including funding, career structure, peer review, gender equity - all fall into science policy and/or policy for science. Molecular biologist, author, educator and mentor.
+@MVEG001
 
 The Problem
 ----------
