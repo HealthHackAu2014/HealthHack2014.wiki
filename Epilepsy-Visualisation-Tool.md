@@ -37,9 +37,9 @@ Describe how your project is saving the world.
 * Tech X
 * Tech Y
 
-Tradeoffs/analysis
+## Tradeoffs/analysis
 
-## What went well, what would you have done better?
+What went well, what would you have done better?
 
 ## Future functionality
 
