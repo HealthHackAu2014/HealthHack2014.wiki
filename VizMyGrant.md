@@ -72,7 +72,10 @@ Tech stack
 ------
 
 + [R](http://www.r-project.org/)
-+ Tech Y
++ [Shiny](http://shiny.rstudio.com/)
++ [Nodejs](http://nodejs.org/)
++ [MongoDB](http://www.mongodb.org/)
++ [D3js](http://d3js.org/)
 
 Tradeoffs/analysis
 -----
@@ -82,4 +85,10 @@ What went well, what would you have done better?
 Future functionality
 --------
 
-What do you want to do next?
++ Clean data from previous years
++ Lobby for more data
+  + Unsuccessful grants
+  + Gender
+  + People involved in a program beside the Chief Investigator
+    + Could we then analyse relationship influence
++ Visualise trends over time (time series)
