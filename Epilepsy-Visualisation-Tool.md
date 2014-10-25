@@ -1,7 +1,7 @@
 # Epilepsy Visualisation Tool
 
 **UX Designers**
-- Esther Lim
+- Esther Lim, NIGHTWISHHHHHH
 
 **Software Engineers**
 - Aleks Bulovic, Team Leader
