@@ -50,7 +50,7 @@ VizMyGrant is an online tool that enables the user to easily visualise the annua
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+VizMyGrant will enable advocates to rapidly explore the characteristics of grants (such as institutions, gender, state) and create compelling visual aids that can be used to highlight areas for policy improvement.
 
 Datasets
 -------
@@ -71,7 +71,7 @@ Links
 Tech stack
 ------
 
-+ Tech X
++ [(http://www.r-project.org/)[R]]
 + Tech Y
 
 Tradeoffs/analysis
