@@ -1,14 +1,13 @@
-Drawing pedigree trees, exporting and importing them
+An online pedigree drawing tool that can be linked to patient data
 ============
 
-Presented by: Andreas Zankl
+Presented by: Professor Andreas Zankl, Garvan Institute
 -----
 
-#### Team of awesomeness: 
+#### Team: 
 
-* Christopher, UX, Visual Designer, SuperMen, do stuff pretty
-* Andrey, Developer, press buttons and make stuff work
-
+* Andrej Griniuk, Developer
+* Christopher Michaelides, UX/UI
 
 The Problem
 ----------
@@ -20,7 +19,7 @@ This is a prototype of a Pedigree tree tool.
 * entities affected by diseases,
 * specify relationships: parent, child, siblings.
 
-#### A tool which helps you to import and export your work in a nice json format.
+#### A tool which helps you to import and export your work in a nice PED format.
 
 
 The Solution
@@ -44,7 +43,7 @@ Links
 Tech stack
 ------
 
-Lots of JavaScript
+JavaScript
 
 Tradeoffs/analysis
 -----
