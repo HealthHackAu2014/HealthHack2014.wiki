@@ -1,18 +1,13 @@
-Mutation Instability Filter
-============
-
-Use this as a template for your team's page.
-
 MIF
 -----
 
 Problem owner: Charles Galea
 
-Team members:  Yuri Feldman
-               Savant Krishna
-               Roslyn Lau
-               Michael Walker
-               Shiho Takegi
+Team members:  Yuri Feldman,
+               Savant Krishna,
+               Roslyn Lau,
+               Michael Walker,
+               Shiho Takegi.
 
 The Problem
 ----------
