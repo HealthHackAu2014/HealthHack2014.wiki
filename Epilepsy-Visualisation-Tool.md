@@ -11,7 +11,7 @@
 
 ## The Problem
 
-Describe the problem in your own words.
+A visualisation of a patient's epileptic history.
 
 ## The Solution
 
