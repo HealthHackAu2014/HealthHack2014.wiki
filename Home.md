@@ -9,7 +9,6 @@
 #### Sunny Sydney teams:
 
 + [[1Disease]]
-+ [[Epilepsy Visualisation Tool]]
 + [[Identify mutations in autoimmunity]]
 + [[Indigenous Life expectancy]]
 + [[Pedigree Drawing Tool]]
@@ -17,3 +16,4 @@
 #### Rainy Melbourne teams:
 
 + [[Viewing the NHMRC funding landscape]]
++ [[Epilepsy Visualisation Tool]]
