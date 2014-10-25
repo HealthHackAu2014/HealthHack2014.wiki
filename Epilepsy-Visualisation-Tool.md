@@ -27,7 +27,7 @@ Describe how your project is saving the world.
 
 ## Links
 
-* Link to a [github](https://github.com/estherlim/evt-hack) repository
+* Link to a [github](https://github.com/estherlim/epilepsy-visualisation-tool) repository
 * Link to [running examples](example.com) where appropriate
 * Link to [youtube](youtube.com) video
 * You need a video uploaded for us to present at closing!
