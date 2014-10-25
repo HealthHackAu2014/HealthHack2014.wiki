@@ -71,7 +71,7 @@ Links
 Tech stack
 ------
 
-+ [(http://www.r-project.org/)[R]]
++ [R](http://www.r-project.org/)
 + Tech Y
 
 Tradeoffs/analysis
