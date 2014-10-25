@@ -12,26 +12,29 @@ Presented by: Professor Andreas Zankl, Garvan Institute
 The Problem
 ----------
 
-This is a prototype of a Pedigree tree tool. 
-#### A tool which helps you to create a pedigree tree: 
-* male and female entities, 
-* identify deceased entities, 
-* entities affected by diseases,
-* specify relationships: parent, child, siblings.
-
-#### A tool which helps you to import and export your work in a nice PED format.
-
+A frequent task in clinical genetics and genetics research is the tracking of clinical features through patient families and linking them to genetic variants. This is frequently conducted through pedigree drawings (family trees). Unfortunately, due to the lack of easy-to-use pedigree drawing programs, this is usually done manually on a piece of paper. This makes pedigree drawings difficult to edit, manipulate and also precludes any computational analysis. For example, you cannot click on an individual in a paper-drawn pedigree to open the associated database record.
 
 The Solution
 -----------
 
-TBA 
+A prototype tool which will allow researchers and clinicians to compile pedigree drawings and export the diagram information in a standard file format. The tool is easy to use and integrate into existing frameworks.
+- In line with pedigree drawing conventions
+- Editable
+- Exportable
+- Stand-alone
+ 
+#### This prototype tool helps you to create a pedigree tree: 
+* male and female entities;
+* identify deceased entities; 
+* entities affected by diseases;
+* specify relationships: parent, child, siblings;
+* import and export your work in a nice PED format.
 
 -------
 
 Describe how your project is saving the world.
 
-TODO
+TBC
 
 Links
 -----
