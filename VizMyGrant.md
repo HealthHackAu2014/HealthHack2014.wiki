@@ -99,3 +99,8 @@ Future functionality
   + People involved in a program beside the Chief Investigator
     + Could we then analyse relationship influence
 + Visualise trends over time (time series)
+
+**Copyright and Licencing**
+
+VizMyGrant 2014-2015. Excerpts, code and links may be used, provided that full and clear credit is given to the VizMyGrant team (Scott Richie, Sean Fleming, Irith Williams, James Walter, Iulian Stefanica, Aaron McAleese, Fred Michna and Marguerite Evans-Galea) and VizMyGrant at https://viz-my-grant.shinyapps.io/view/ with appropriate and specific direction to the original content.
+
