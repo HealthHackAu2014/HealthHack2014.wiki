@@ -1,12 +1,12 @@
 # Epilepsy Visualisation Tool
 
 **UX Designers**
-- Esther Lim, NIGHTWISHHHHHH
+- Esther Lim
 
 **Software Engineers**
-- Aleks Bulovic, Team Leader
-- Miguel Sanchez, Mr President
-- Vincent Guerandel, Batman
+- Aleks Bulovic
+- Miguel Sanchez
+- Vincent Guerandel
 
 
 ## The Problem
