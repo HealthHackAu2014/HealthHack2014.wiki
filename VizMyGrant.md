@@ -7,11 +7,9 @@ People:
 
 A Ph.D. student in the life sciences who works on Bioinformatics problems. He has a background in computer science, and data analysis. He is also interested in data visualisation. 
 
-**[Sean Fleming](http://aseanfleming.blogspot.com.au/)**
+**[Sean Fleming](http://aseanfleming.blogspot.com.au/) - [@a_sean_fleming](https://twitter.com/a_sean_fleming)**
 
 A developer with skills around .Net and SQL databases. Also dabbles in chef, nodejs, mongodb, and a few other technologies.
-+ Twitter: [@a_sean_fleming](https://twitter.com/a_sean_fleming)
-
 
 **Irith Williams**
 
