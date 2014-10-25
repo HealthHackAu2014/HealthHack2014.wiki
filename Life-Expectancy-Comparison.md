@@ -7,7 +7,9 @@ Team name & bio
 -----
 
 Clare Coleman - Problem Owner
-
+Belinda Bennetts
+Rachel Bunder
+Marzieh Morovatpasand
 
 
 The Problem
@@ -47,8 +49,7 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
+Lots of javascript, d3js
 
 Tradeoffs/analysis
 -----
