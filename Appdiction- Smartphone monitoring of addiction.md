@@ -1,18 +1,17 @@
-_Appdicted_- Smartphone monitoring of addiction
+_Appdiction_- Smartphone monitoring of addiction
 ============
 
 Team Members
 ----------
-Andreas Limberopoulos
-Han D. Phan
-Shahed Kamal
-Victor Augusteo
-Andrew Tang
-Bec Martin
-Pranay Pradhananga
-Ben Fulcher
-George Youssef
-
+* Andreas Limberopoulos
+* Han D. Phan
+* Shahed Kamal
+* Victor Augusteo
+* Andrew Tang
+* Bec Martin
+* Pranay Pradhananga
+* Ben Fulcher
+* George Youssef
 
 The Problem
 ----------
