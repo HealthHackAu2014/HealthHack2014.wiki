@@ -45,7 +45,7 @@ As an individual researcher or an organisation, such a tool would allow you to w
 The Solution
 -----------
 
-Describe your solution.
+VizMyGrant is an online tool that enables the user to easily visualise the annual National Health & Medical Research Funding allocation and trends based on publicly available data. 
 
 Application/Relevance
 -------
