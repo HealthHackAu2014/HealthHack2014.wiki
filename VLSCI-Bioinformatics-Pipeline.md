@@ -11,7 +11,7 @@ Developers
 The Problem
 ----------
 
-Genome Wide Association Studies (GWAS) involve complicated workflows broken down into a sequence of stages.
+Whole genome sequencing experients involve complicated workflows broken down into a sequence of stages.
 The analysis at any specific stage consists of inputting data from one file and outputting it to another.
 That output file is then used as the input for the next stage.
 
