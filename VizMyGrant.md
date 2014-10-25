@@ -27,6 +27,13 @@ Data vis specialist, Maps/GIS, data analyst.
 
 Data analyst.
 
+**Fred Michna**
+
+I.T for resilient communities researcher.
+Maps, society, environment and participatory technology.
+about.me/fred.michna
+@fredmichna
+
 **Marguerite Evans-Galea**
 
 Biomedical researcher developing therapies and biomarkers for neurodegenerative disease. Advocate for science and research, and also the research workforce: examining issues including funding, career structure, peer review, gender equity - all fall into science policy and/or policy for science. Molecular biologist, author, educator and mentor.
