@@ -23,9 +23,9 @@ Frontend/backend (Java) developer who should be sleeping now! Founder of researc
 
 Data vis specialist, Maps/GIS, data analyst.
 
-**Aaron McAleese**
+**[Aaron McAleese](https://www.linkedin.com/pub/aaron-mcaleese/17/24a/397)**
 
-Data analyst.
+Data science and analytics consultant - specialist in driving optimal solutions in organisational and marketing strategy through intelligent and creative data mining, statistical analysis and customer insight.
 
 **Fred Michna**
 
