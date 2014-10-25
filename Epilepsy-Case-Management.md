@@ -6,10 +6,9 @@ Use this as a template for your team's page.
 Team name & bio
 -----
 
-List of your team members and your assorted superpowers.
-Lachlan (Datakid) - data master
-Taylor Griffin - developer
-Stuart Harris - developer
++ Lachlan (Datakid) - data master
++ Taylor Griffin - developer
++ Stuart Harris - developer
 
 The Problem
 ----------
@@ -34,10 +33,6 @@ Links to datasets used.
 
 Links
 -----
-
-+ []https://github.com/datakid/hh2014-epilepsy/
-https://github.com/datakid/hh2014-epilepsy.git
-
 + Link to [github repository](https://github.com/datakid/hh2014-epilepsy/)
 + Link to [clone github repository](https://github.com/datakid/hh2014-epilepsy.git)
 + Link to [Epilepsy Case Management Demo](http://115.146.95.69:8000/admin/) login demo/demo
@@ -47,10 +42,10 @@ https://github.com/datakid/hh2014-epilepsy.git
 
 Tech stack
 ------
-Python 2.7
-Django
-Sqlite3
-d3 and ember javascript visualization frameworks.
++ Python 2.7
++ Django
++ Sqlite3
++ d3 and ember javascript visualization frameworks.
 
 Tradeoffs/analysis
 -----
