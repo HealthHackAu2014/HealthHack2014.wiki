@@ -1,4 +1,4 @@
-_Appdiction_- Smartphone monitoring of addiction
+_girror_: Tracking your emotions and gambling behaviour
 ============
 
 Team Members
