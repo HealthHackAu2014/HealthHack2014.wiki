@@ -42,10 +42,12 @@ Links
 
 Tech stack
 ------
-+ Python 2.7
-+ Django
-+ Sqlite3
-+ d3 and ember javascript visualization frameworks.
++ Ubuntu hosted by Nectar
++ Python 2.7 language
++ Django web framework
++ Sqlite3 database
++ Ember javascript SPA framework
++ D3 javascript visualisation frameworks.
 
 Tradeoffs/analysis
 -----
