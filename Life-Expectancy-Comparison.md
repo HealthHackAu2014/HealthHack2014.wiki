@@ -13,7 +13,7 @@ Clare Coleman - Problem Owner
 The Problem
 ----------
 
-Describe the problem in your own words.
+Life Expectancy calculations for Aboriginal and Torres Strait Islanders have undergone a large number of changes over recent years. The Australian Bureau of Statistics has undertaken two major linkage projects over the past 2 census collections where Census records are matched to death registrations in order to estimate the under identification of Aboriginal and Torres Strait Islanders in the mortality statistics. The headline life expectancy is sensitive to the variation in these identification parameters.
 
 The Solution
 -----------
@@ -23,12 +23,16 @@ The team has decided to create an interactive visualisation that can inform the 
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+Each year the Prime Minister of Australia makes a report on the 'Closing the Gap' strategy. This application will help those who create the statistics that are reported more aware of the ramifications of the assumptions that are being made. 
 
 Datasets
 -------
 
-Links to datasets used.
+The two major reports used to create this application are:
+
+ABS. (2013a). Death Registrations to Census Linkage Project - Methodology and Quality Assessment Australia 2011-2012.  Canberra: Commonwealth of Australia.
+ABS. (2013b). Life Tables for Aboriginal and Torres Strait Islander Australians.  Canberra: ABS.
+
 
 
 Links
