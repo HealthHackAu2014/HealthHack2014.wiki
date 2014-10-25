@@ -15,6 +15,22 @@ A developer with skills around .Net and SQL databases. Also dabbles in chef, nod
 
 A user experience designer/researcher who should be at home writing up her Masters. Manages the LinkedIn group 'Designing for Health in Australia'... come and talk about making healthcare better through design!
 
+**Iulian Stefanica**
+
+Frontend/backend (Java) developer who should be sleeping now! Founder of researchyo.com and deezey.com
+
+**James Walter**
+
+Data vis specialist, Maps/GIS, data analyst.
+
+**Aaron McAleese**
+
+Data analyst.
+
+**Marguerite Evans-Galea**
+
+Biomedical researcher developing therapies and biomarkers for neurodegenerative disease. Advocate for science and research, and also the research workforce: examining issues including funding, career structure, peer review, gender equity - all fall into science policy and/or policy for science. Molecular biologist, author, educator and mentor.
+
 The Problem
 ----------
 
