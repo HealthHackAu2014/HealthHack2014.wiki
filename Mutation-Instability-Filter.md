@@ -10,7 +10,7 @@ Problem owner: Charles Galea
 
 Team members:  Yuri Feldman
                Savant Krishna
-               Roz
+               Roslyn Lau
                Michael Walker
                Shiho Takegi
 
