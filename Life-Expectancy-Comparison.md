@@ -34,8 +34,8 @@ Links to datasets used.
 Links
 -----
 
-+ Link to [github repository](https://github.com/RachelBunder/LifeExpectancyComparison)
-+ Link to [running examples](http://example.com) where appropriate
++ Link to [github repository](https://github.com/LifeExpectancyComparison/lifeexpectancycomparison.github.io)
++ Demo site hosted on [GitHub Pages](http://lifeexpectancycomparison.github.io/)
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
 **You need a video uploaded for us to present at closing!**
