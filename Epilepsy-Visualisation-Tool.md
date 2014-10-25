@@ -5,8 +5,8 @@
 
 **Software Engineers**
 - Aleks Bulovic, Team Leader
-- Miguel Sanchez
-- Vincent Guerandel
+- Miguel Sanchez, Mr President
+- Vincent Guerandel, Batman
 
 
 ## The Problem
