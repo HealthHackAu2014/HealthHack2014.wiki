@@ -33,6 +33,7 @@ Links to datasets used.
 Links
 -----
 
++ Link to [Garvan Open Source Software Space](https://ccg.garvan.org.au/confluence/display/GOSS/Garvan+Open+Source+Software)
 + Link to [github repository](http://example.com)
 + Link to [running examples](http://example.com) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
@@ -54,8 +55,3 @@ Future functionality
 --------
 
 What do you want to do next?
-
-Garvan Account
---------
-
-Team members for this project can access related materials on the Garvan website using the HealthHack Garvan OSS account.
