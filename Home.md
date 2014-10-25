@@ -12,6 +12,8 @@
 + [[Identify mutations in autoimmunity]]
 + [[Indigenous Life expectancy]]
 + [[Pedigree Drawing Tool]]
++ [[Building a Platform to Aggregate and Visualize Genome Sequencing Metrics]]
++ [[Automated Comparison, Mutation Annotation and Amino Acid Substitutions with CSV Export]]
 
 #### Rainy Melbourne teams:
 
