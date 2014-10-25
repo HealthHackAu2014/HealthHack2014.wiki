@@ -17,7 +17,7 @@
 
 #### Rainy Melbourne teams:
 
-+ [[Viewing the NHMRC funding landscape]]
++ [[Viewing-the-NHMRC-funding-landscape][Viewing the NHMRC funding landscape]]
 + [[Epilepsy Visualisation Tool]]
 + [[VLSCI Bioinformatics Pipeline]]
 + [[Mutation Instability Filter]]
