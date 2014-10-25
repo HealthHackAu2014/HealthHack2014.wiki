@@ -13,7 +13,7 @@
 + [[Indigenous Life expectancy]]
 + [[Pedigree Drawing Tool]]
 + [[Building a Platform to Aggregate and Visualize Genome Sequencing Metrics | https://ccg.garvan.org.au/confluence/display/GOSS/Building+a+Platform+to+Aggregate+and+Visualize+Genome+Sequencing+Metrics]]
-+ [[Automated Comparison, Mutation Annotation and Amino Acid Substitutions with CSV Export]]
++ [[Automated Comparison, Mutation Annotation and Amino Acid Substitutions with CSV Export | https://ccg.garvan.org.au/confluence/display/GOSS/Automated+Comparison%2C+Mutation+Annotation+and+Amino+Acid+Substitutions+with+CSV+Export]]
 + [[Life Expectancy Comparison]]
 
 #### Rainy Melbourne teams:
