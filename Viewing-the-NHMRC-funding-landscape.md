@@ -7,6 +7,8 @@ People:
 
 A Ph.D. student in the life sciences who works on Bioinformatics problems. He has a background in computer science, and data analysis. He is also interested in data visualisation. 
 
+**Sean Fleming**
+A developer with skills around .Net and SQL databases. Also dabbles in chef, nodejs, mongodb, and a few other technologies.
 
 The Problem
 ----------
@@ -26,7 +28,8 @@ Describe how your project is saving the world.
 Datasets
 -------
 
-Links to datasets used.
++ https://www.nhmrc.gov.au/grants/outcomes-funding-rounds
++ https://www.nhmrc.gov.au/_files_nhmrc/file/grants/funding/
 
 
 Links
