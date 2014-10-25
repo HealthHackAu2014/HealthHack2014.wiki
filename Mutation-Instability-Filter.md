@@ -44,8 +44,12 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
++ Written in Ruby
++ RCSB Protein Data Bank (http://www.rcsb.org/pdb/home/home.do)
++ iStable (http://predictor.nchu.edu.tw/istable/)
++ FoldX (http://foldx.crg.es/)
++ Duet (http://bioinformatics.ca/links_directory/tool/35345/duet)
++ Eris (http://dokhlab.unc.edu/tools/eris/)
 
 Tradeoffs/analysis
 -----
@@ -56,4 +60,3 @@ Future functionality
 --------
 Integrate with other web applications, e.g. Galaxy.
 Identify potential protein targets for drug development.
-What do you want to do next?
