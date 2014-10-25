@@ -4,7 +4,7 @@
 - Esther Lim
 
 **Software Engineers**
-- Aleks Bulovic
+- Aleks Bulovic, Team Leader
 - Miguel Sanchez
 - Vincent Guerandel
 
