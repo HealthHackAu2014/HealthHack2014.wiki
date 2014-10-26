@@ -4,42 +4,43 @@ _GIRROR_: Tracking your emotions and gambling behaviour
 Team Members
 ----------
 * Bec Martin 
-- @justbecausebec 
-- contact@becmartin.com.au
-- http://au.linkedin.com/pub/rebecca-martin/38/6a9/880
+** @justbecausebec 
+** contact@becmartin.com.au
+** http://au.linkedin.com/pub/rebecca-martin/38/6a9/880
 
 * Han D. Phan 
-- han.phan@monash.edu
+** han.phan@monash.edu
+** http://www.linkedin.com/in/phanduyhan
 
 * Victor Augusteo 
-- augusteo@gmail.com
-- http://au.linkedin.com/in/victoraugusteo
+** augusteo@gmail.com
+** http://au.linkedin.com/in/victoraugusteo
 
 * Jonathan Liono 
-- jonathan.liono@gmail.com
-- http://au.linkedin.com/in/jonathanliono
+** jonathan.liono@gmail.com
+** http://au.linkedin.com/in/jonathanliono
 
 * Shahed Kamal 
-- @shahedx7 
-- shahed@inov.io
+** @shahedx7 
+** shahed@inov.io
 
 * Andrew Tang 
-- @tangandrew 
-- andy@andrewtang.net 
-- http://au.linkedin.com/pub/andrew-tang/23/b9/b09
+** @tangandrew 
+** andy@andrewtang.net 
+** http://au.linkedin.com/pub/andrew-tang/23/b9/b09
 
 * Andreas Limberopoulos 
-- @limbera 
-- me@limbera.com.au
-- http://au.linkedin.com/pub/andreas-limberopoulos/56/89a/512/
+** @limbera 
+** me@limbera.com.au
+** http://au.linkedin.com/pub/andreas-limberopoulos/56/89a/512/
 
 * Ben Fulcher 
-- @poisontonic 
-- ben.fulcher@monash.edu
+** @poisontonic 
+** ben.fulcher@monash.edu
 
 * George Youssef:
-- george.youssef@monash.edu
-- http://au.linkedin.com/pub/george-youssef/33/309/522
+** george.youssef@monash.edu
+** http://au.linkedin.com/pub/george-youssef/33/309/522
 
 The Problem
 ----------
