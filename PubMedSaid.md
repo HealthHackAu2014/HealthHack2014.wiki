@@ -74,7 +74,7 @@ Links
 -----
 
 + Link to [backend repo](https://github.com/xiuchengquek/Healthhack2014) and [frontend visual](https://github.com/Svetixbot/pubmedsaid)
-+ Link to [running examples](http://svetixbot.github.io/pubmedsaid/) where appropriate
++ Link to [DEMO]
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
 **You need a video uploaded for us to present at closing!**
