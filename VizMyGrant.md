@@ -86,9 +86,12 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-We applied a design strategy to approach the idea. We aimed to develop an online tool that examined the annual NHMRC funding landscape every year and over time. As we went through the process, we discovered that including temporal analyses was beyond the scope of this weekend. 
+We applied a design strategies for analysis and synthesis to approach the idea. Our original aim was to develop an online tool that examined the annual NHMRC funding landscape every year and over time. As we went through the process, we discovered that including temporal analyses was beyond the scope of this weekend. 
 
 Data collection was relatively straight-forward while data cleansing was time-consuming and labour intensive.
+During our analysis we realised that we needed to devote resources to a functioning backend and data architecture, this gave us limited scope for refining visual treatment and interactivity. As a consequence we decided to limit the visualisation data to 2014 data sets.
+
+We arrived at a mixed technology solution in order to take advantage of each individual's skill sets. This has meant that the end solution is hosted across different cloud providers and we bring it together through a project dashboard. This means that the maintenance team need a very diverse range of skills, it might make sense to rationalise this in the future.
 
 Future functionality
 --------
