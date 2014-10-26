@@ -37,10 +37,7 @@ Links to image files in future versions
 
 ## Links
 
-Link to github repository
-Link to running examples where appropriate
-Link to youtube video
-You need a video uploaded for us to present at closing!
+http://youtu.be/705BP3xSgMk
 
 ## Tech stack
 
