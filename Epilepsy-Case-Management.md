@@ -46,6 +46,7 @@ Links
 -----
 + Link to [github repository](https://github.com/datakid/hh2014-epilepsy/)
 + Link to [clone github repository](https://github.com/datakid/hh2014-epilepsy.git)
++ Link to [ECM Viz Demo](http://115.146.95.69:8000/records/visual/)
 + Link to [Epilepsy Case Management Admin Demo](http://115.146.95.69:8000/admin/) login demo/demo
 + Link to [ECM Front End](http://115.146.95.69:8000/records/patient-list/)
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
