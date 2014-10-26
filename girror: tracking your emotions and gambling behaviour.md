@@ -41,10 +41,9 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-+
-
 Future functionality
 --------
-
-What do you want to do next?
++ Web client to access data using REST API 
++ Allow modification/addition of survey questions
++ Implement graphs in the iOS client 
 
