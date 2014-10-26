@@ -70,6 +70,7 @@ Tradeoffs/analysis
 * not all team members were knowledgable in all technologies - alternatively, great to have diverse skill sets
 * Project Owner's initial data format made it hard for the owner's to visualise just how much could be done
 * Lack of time meant we could only implement broad stroke ideas - potentialities.
+* Project owner mentioned that they weren't collecting enough or the right type of data - that can be improved as end users become more comfortable with the project.
 
 Future functionality
 --------
@@ -79,4 +80,4 @@ Future functionality
 * improving the visualisation interface to include adjustable date ranges, inclusion and exclusion of data
 * search - conceivably patient numbers would be very large.
 * Authorization and Authentication - restrict who can login and what they see when they are logged in
-
+* because there is an API to the data, anything can be visualised with enough finessing.
