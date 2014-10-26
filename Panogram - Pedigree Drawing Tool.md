@@ -22,7 +22,7 @@ A prototype tool which will allow researchers and clinicians to compile pedigree
 - Editable
 - Exportable
 - Stand-alone
-- Multiplatform (Mac & PC)
+- Multiplatform (Mac, PC, Tablets, Browser)
 - Ready to use now
  
 #### This prototype tool helps you to create a pedigree tree: 
@@ -44,7 +44,8 @@ Links
 -----
 
 + Link to [github repository](https://github.com/panogram/panogram)
-+ Link to [running examples](https://github.com/panogram/panogram/releases)
++ Link to [Desktop versions (Mac & PC)](https://github.com/panogram/panogram/releases)
++ Link to [Web App version](https://www.panogram.org/panogram/)
 + Link to [youtube video](http://youtu.be/SOY9mx1irnY)
 
 Tech stack
