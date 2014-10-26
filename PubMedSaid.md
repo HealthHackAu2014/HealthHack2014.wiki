@@ -27,9 +27,21 @@ The Solution
 
 Converting of the identifiers from the database into meaningful biological text and meta information for each article
 
-A visual search tool biomedical researchers that enables search of PubMed and rank articles by specific biomedical terms, fast!.
+A visual search tool that allows biomedical researchers to search for their gene or protein and retrieve all related literature from PubMed represented by related biological terms from multiple knowledge databases. Relevance of the query results will be ranked by the number of terms they appear in literature
 
 [The prototype](http://svetixbot.github.io/pubmedsaid/)
+
+We have now a working prototype displaying related literature and biological information extracted from the following databases
+
+[Gene Ontologies Cellular Component](http://geneontology.org/page/molecular-function-ontology-guidelines
+)
+[Gene Ontologies Molecular Functions](http://geneontology.org/page/molecular-function-ontology-guidelines
+)
+[Gene Ontologies Biological Process](http://geneontology.org/page/biological-process-ontology-guidelines)
+[Wikipedia](http://www.wikipedia.org)
+[Pubmed](http://www.ncbi.nlm.nih.gov/pubmed)
+[Diseases Database](www.diseasedatabase.com)
+
 
 Application/Relevance
 -------
