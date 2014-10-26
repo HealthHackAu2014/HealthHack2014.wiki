@@ -14,8 +14,6 @@ Team name & bio
 The Problem
 ----------
 
-The problem: 
-
 The Australian Bureau of Statistics (ABS) perform calculations to find the Life Expectancy of Aboriginal and Torres Strait Islanders. This is an important figure used in the [Closing the Gap](http://www.aihw.gov.au/closingthegap/) initiative which aims to reduce the disadvantages for Aboriginal and Torres Strait Islanders. Currently the life expectancy for all Australian men is 79.7 years and for Australian women it is 83.1 years. For Aboriginal and Torres Strait Islander men the life expectancy is 69.1 years and 73.7 years for women. This is is a 10.6 year difference for men and a 9.4 for women. 
 
  To perform these calculations the number of Aboriginal and Torres Strait Islanders who have died and their age are needed. This information is collected through death certificate information. Studies have been conducted linking death certificates with census data to try and estimate the accuracy of the number of these deaths. 
@@ -56,7 +54,7 @@ The team has decided to create an interactive visualisation that can inform the 
 Application/Relevance
 -------
 
-Each year the Prime Minister of Australia makes a report on the 'Closing the Gap' strategy. This application will help those who create the statistics that are reported more aware of the ramifications of the assumptions that are being made. 
+Each year the Prime Minister of Australia makes a report on the 'Closing the Gap' strategy which includes the life expectancy statistics for Aboriginals and Torres Strait Islanders. This application will help those who create the statistics that are reported more aware of the ramifications of the assumptions that are being made. This in turn will allow for more accurate life expectancy figures, which will allow for better targeted services to decrease the gap for Aboriginals and Torres Strait Islanders life outcomes.
 
 Datasets
 -------
