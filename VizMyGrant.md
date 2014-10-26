@@ -3,7 +3,7 @@
 
 People:
 
-**Scott Ritchie**
+**[Scott Ritchie](http://au.linkedin.com/pub/scott-ritchie/33/993/612) ([@sritchie73] (https://twitter.com/sritchie73))**
 
 A Ph.D. student in the life sciences who works on Bioinformatics problems. He has a background in computer science, and data analysis. He is also interested in data visualisation. 
 
