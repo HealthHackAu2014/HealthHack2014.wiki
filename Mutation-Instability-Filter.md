@@ -7,7 +7,7 @@ Team members:  Yuri Feldman,
                Savant Krishna,
                Roslyn Lau,
                Michael Walker,
-               Shiho Takegi.
+               Shiho Takagi.
 
 The Problem
 ----------
