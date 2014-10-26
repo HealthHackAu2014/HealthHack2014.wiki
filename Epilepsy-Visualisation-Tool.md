@@ -17,7 +17,7 @@ A visualisation of a patient's epileptic history.
 
 ## Application/Relevance
 
-Describe how your project is saving the world.
+Allowing clinicians to view data on a patient's epilepsy history, to help them to make informed decisions where a patient's medical history is concerned. 
 
 ## Datasets
 
