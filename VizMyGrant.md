@@ -17,7 +17,7 @@ A user experience designer/researcher who should be at home writing up her Maste
 
 **[Iulian Stefanica](https://www.linkedin.com/in/stefanicai) ([@stefanicai](https://www.linkedin.com/in/stefanicai))**
 
-Frontend and backend (Java) developer who should be sleeping now! Getting used to playing with data visualization ... hackathons are great for that! Founder at www.researchyo.com
+Frontend and backend (Java) developer who should be sleeping now! Getting used to playing with data visualization ... hackathons are great for that! Founder at www.researchyo.com.
 
 **[James Walter](https://www.linkedin.com/pub/james-walter/48/900/853) ([@jamespwalter](https://twitter.com/jamespwalter))**
 
