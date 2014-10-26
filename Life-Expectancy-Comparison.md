@@ -89,5 +89,11 @@ What went well, what would you have done better?
 
 Future functionality
 --------
+We propose a three phase process to complete this project.
 
-What do you want to do next?
+The first phase is what we have completed in this weekend: a website which allows the user to change underlying assumptions and compare the life expectancy calculated from these assumptions with the official life expectancy as calculated by the Australian Bureau of Statistics (ABS). The assumptions made by the ABS are also shown. 
+
+The next phase is to allow for multiple comparisons. Instead of having just one set of assumptions, we want to be able to compare multiple sets of assumptions to the official life expectation. This means we need the ability to add more comparison columns and still be able to adjust the assumptions in each.
+
+The final phase is to extend this comparison to problems beyond life expectancy. The life expectancy problem is characterised by multiple inputs with a single output. Many problems have this structure. We would love the ability to change the number of inputs we are considering as well as the underlying model. 
+
