@@ -18,17 +18,17 @@ An app currently exists to help assist this process. Unfortunately, it requires 
 
 ## The Solution
 
-The redesign of the app integrated the following features
-- Location based search
-- New screening UI to capture and document observations catering for low literacy users
-- Ability to add screening modules for other observable diseases
+To help assist community worker screen and treat for scabies, we are developing an app that provides the following features:
+
+- An intuitive, image-based interface to help capture and document observations in manner that caters for low-literacy and little clinical knowledge
+- Location based search allowing workers to look up patients based on their address
+- Ability to extend the application to allow it to be used for other diseases
 - Bulk screening to reduce community fatigue and increase efficiency
-- Remote quality control system allowing experts to oversee screening process
+- Remote quality control system allowing experts to oversee and audit the screening process
 
 ## Application/Relevance
 
-Democratising the screening process by making it more accessible
-and giving community control and ownership of the healthcare process.
+Democratising the screening process by making it more accessible and giving community control and ownership of the healthcare process.
 
 ## Datasets
 
@@ -44,7 +44,7 @@ You need a video uploaded for us to present at closing!
 
 ## Tech stack
 
-The program is currently developed as a prototype so we haven't particularly focused on the implementation details. However, our intention would be to implement the app using a HTML-based framework allowing it to be delivered on all major platforms including both iOS and Android phones. At this stage, we do not feel it is necessary to build as a native app as the performance requirements are not particularly demanding and all features can be achieved in HTML.
+The program is currently developed as a prototype so we haven't particularly focused on the implementation details. However, our intention is to implement the app using a HTML-based framework allowing it to be delivered on all major platforms including both iOS and Android phones. At this stage, we do not feel it is necessary to build as a native app as the performance requirements are not particularly demanding and all features can be achieved in HTML.
 
 ## What went well, what would you have done better?
 
