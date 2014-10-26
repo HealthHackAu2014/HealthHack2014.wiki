@@ -66,9 +66,10 @@ Courtesy of Dr. Tyani Chan
 Links
 -----
 
-+ Link to [github repository](http://example.com)
-+ Link to [running examples](http://example.com) where appropriate
-+ Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
++ Link to [Google Code repository](https://dnalyse.googlecode.com/svn/trunk/)
++ Link to [running examples](https://dnalyse.googlecode.com/svn/trunk/)
++ Link to [youtube video](http://youtu.be/qc-S8wh9sw4)
++ Link to [User guide]https://dnalyse.googlecode.com/svn/trunk/DNAlyse/HealthHack2014/HealthHack2014/UserGuide.ppt)
 
 **You need a video uploaded for us to present at closing!**
 
