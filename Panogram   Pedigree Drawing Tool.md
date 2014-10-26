@@ -62,4 +62,3 @@ Since we wanted to produce a finalised software application that could be downlo
 
 Future functionality
 --------
-Working on deployment via tablets.
