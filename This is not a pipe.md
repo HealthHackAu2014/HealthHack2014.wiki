@@ -79,14 +79,15 @@ Tradeoffs/analysis
 
 A problem we found was that none of the developers had immense
 strength in the areas required to address all the aspects of the problem.
-We all had at least some experience working over ssh in a Unix environment,
-and two of the developers had some passing familiarity with python,
-but t
-it would have helped to have more python expertise
-and some experience implementing interprocess communication,
+All the problem solvers had at least some experience working over ssh in a Unix environment,
+and two had at least some passing familiarity with python,
+but given the scope of the problem we found ourselves a bit out of our depth.
+We would have felt more comfortable if we had more expertise in python,
+and some previous experience implementing interprocess communication, threading,
+message queuing, and writing interpreters for domain specific languages.
 
 
 Future functionality
 --------
 
-Given the opportunity, we would enjoy being able to continue working
+Given the opportunity, we would enjoy being able to continue working with the problem owners to flesh the solution out more.
