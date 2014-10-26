@@ -6,7 +6,7 @@ Team Members:
 * **Amanda Wise**: Project manager, user experience designer at ThoughtWorks.
 * **Quek Xiu Cheng**: PhD Scholar at Garvan Institute of Medical Research 
 * [**Andy Zeng**](http://au.linkedin.com/pub/andy-yiling-zeng/32/a9/b58): Data scientist at ThoughtWorks.
-* **Chunxiao Lin**: Ex research scientist at Intel.
+* [**Chunxiao Lin**](https://www.linkedin.com/in/chunxiaolin): Ex research scientist at Intel.
 * **Svetlana Filimonova**: Dev at ThoughtWorks.
 * **Manuel Paul Anil Kumar Joseph**: Lead dev at ThoughtWorks.
 
