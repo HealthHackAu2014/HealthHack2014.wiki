@@ -60,12 +60,22 @@ Links
 Tech stack
 ------
 
-Javascript and d3js for the webpage. Action for the mockup. 
+Javascript and d3js for the webpage. Axure for the mockup. After Effects for the video. 
 
 Tradeoffs/analysis
 -----
 
 What went well, what would you have done better?
+
+What went well:
+* Clare now have something to take to a conference next month. The product will be used in her talk. 
+* Have a fully functional phase 1 (see future functionality)
+* We worked well together. 
+
+
+what didn't go so well:
+* Not being able to fully link the java script to the Belinda's mock up
+* We needed more time for the video
 
 Future functionality
 --------
