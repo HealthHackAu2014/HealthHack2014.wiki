@@ -46,7 +46,7 @@ Datasets
 Currently the datasets used in the project include:
 * In-house full-text minded data
    * 6 billion data-points amounting to 700GB in size 
-*[Disease](http://berkeleybop.org/ontologies/doid.obo)
+* [Disease](http://berkeleybop.org/ontologies/doid.obo)
 * [Go](http://berkeleybop.org/ontologies/go.obo): in which we use three subsets:
   * GO-CC
   * GO-BP
