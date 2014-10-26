@@ -25,6 +25,8 @@ However, while we have reduce the amount of information for each articles into k
 The Solution
 -----------
 
+Converting of the identifiers from the database into meaningful biological text and meta information for each article
+
 A visual search tool biomedical researchers that enables search of PubMed and rank articles by specific biomedical terms, fast!.
 
 [The prototype](http://svetixbot.github.io/pubmedsaid/)
