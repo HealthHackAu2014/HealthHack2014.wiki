@@ -14,7 +14,13 @@ Team Members:
 The Problem
 ----------
 
-The rapidly growing body of scientific literature contains a wealth of information that is specifically written for a human audience. Reading through this information to extract links between data entities is however a time-consuming effort that requires expert knowledge. In addition, with the advent new experimental techniques provide sets of hundreds of genes that requires investigation and this can be overwhelming. We need to understand what these large gene sets have in common and how they link to diseases such as cancer and diabetes. We have processed more than 2 million full-text scientific articles on biological and medical sciences contained within Pubmed Central, extracted meaningful keywords and associated these with categories such as disease, genes, biological pathways, cellular function and many more. The resulting 6 billion data points have been deposited in a document database (MongoDB), that is available through a Web API. However, while we have reduce the amount of information for each articles into keywords, visualization these data remains a challenge.
+The rapidly growing body of scientific literature contains a wealth of information that is specifically written for a human audience. Reading through this information to extract links between data entities is however a time-consuming effort that requires expert knowledge. 
+
+In addition, with the advent new experimental techniques provide sets of hundreds of genes that requires investigation and this can be overwhelming. We need to understand what these large gene sets have in common and how they link to diseases such as cancer and diabetes. We have processed more than 2 million full-text scientific articles on biological and medical sciences contained within PubMed Central, extracted meaningful keywords and associated these with categories such as disease, genes, biological pathways, cellular function and many more. The resulting 6 billion data points have been deposited in a document database (MongoDB), that is available through a Web API. 
+
+
+However, while we have reduce the amount of information for each articles into keywords, visualisation these data remains a challenge. To begin with, data are store as identifiers and values that are not human readable. Furthermore, given the huge amount of data for any given gene or protein, it still remains a challenge to extract information most relevant to the researcher.
+ 
 
 The Solution
 -----------
