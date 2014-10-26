@@ -53,9 +53,8 @@ Links
 
 + [Github repository](https://github.com/LifeExpectancyComparison/lifeexpectancycomparison.github.io)
 + Demo site hosted on [GitHub Pages](http://lifeexpectancycomparison.github.io/)
++ [Axure Prototype](http://ojyqc4.axshare.com/#c=2)
 + [Youtube video](http://youtu.be/Q9BoCI7rkxc)
-
-**You need a video uploaded for us to present at closing!**
 
 Tech stack
 ------
