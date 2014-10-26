@@ -57,7 +57,7 @@ These app will allow clinicians to develop personalised treatments that target a
 Links
 -----
 
-+ iOS source code: https://bitbucket.org/Augusteo/girror
++ iOS source code: https://github.com/augusteo/Girror
 + Android source code: https://github.com/justbecausebec/Girror
 
 Tech stack
