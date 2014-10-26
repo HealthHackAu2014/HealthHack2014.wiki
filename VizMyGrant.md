@@ -95,14 +95,12 @@ We arrived at a mixed technology solution in order to take advantage of each ind
 
 Future functionality
 --------
-
-+ Clean data from previous years
-+ Lobby for more data
-  + Unsuccessful grants
-  + Gender
-  + People involved in a program beside the Chief Investigator
-    + Could we then analyse relationship influence
-+ Visualise trends over time (time series)
++ Increase intelligence and flexibility on the data import/cleaning so that Maggie (or someone in her role) can update the dataset as NMHRC releases new updates. Given data is only released once a year, the pragmatic option may be to just hire someone for the 1 day a year that it will take to import the new data sets.
++ Clean and Import older data sets
++ More thorough quality control (maybe)
++ Identify new data sources that can extend the categories and fields that we have available to analyse with
++ Incorporate time series filters/views into the current set of visualisations (not done because we only had 2014 data)
++ Make all visualisations/tools point at the same source of data, at the moment they need to be manually applied to each solution. A central web based api that can be used by all could be one solution.
 
 **Copyright and Licencing**
 
