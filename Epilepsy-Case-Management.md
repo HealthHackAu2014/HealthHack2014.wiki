@@ -6,7 +6,7 @@ Use this as a template for your team's page.
 Team name & bio
 -----
 
-+ Lachlan (Datakid) - data master
++ [Lachlan](https://twitter.com/datakid23) (Datakid) - data master
 + Taylor Griffin - developer
 + Stuart Harris - developer
 
