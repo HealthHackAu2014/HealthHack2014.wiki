@@ -19,7 +19,7 @@ A user experience designer/researcher who should be at home writing up her Maste
 
 Frontend/backend (Java) developer who should be sleeping now! Founder of researchyo.com and deezey.com
 
-**[James Walter](https://www.linkedin.com/pub/james-walter/48/900/853)**
+**[James Walter](https://www.linkedin.com/pub/james-walter/48/900/853) ([@jamespwalter](https://twitter.com/jamespwalter))**
 
 Logistics Analyst at Australia Post.  Specialises in Data Visualisation, Maps/GIS, and general Analytics.
 
