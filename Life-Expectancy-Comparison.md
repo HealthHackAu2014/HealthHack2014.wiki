@@ -51,9 +51,9 @@ ABS. (2013b). Life Tables for Aboriginal and Torres Strait Islander Australians.
 Links
 -----
 
-+ Link to [github repository](https://github.com/LifeExpectancyComparison/lifeexpectancycomparison.github.io)
++ [Github repository](https://github.com/LifeExpectancyComparison/lifeexpectancycomparison.github.io)
 + Demo site hosted on [GitHub Pages](http://lifeexpectancycomparison.github.io/)
-+ Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
++ [Youtube video](http://youtu.be/Q9BoCI7rkxc)
 
 **You need a video uploaded for us to present at closing!**
 
@@ -86,4 +86,3 @@ The first phase is what we have completed in this weekend: a website which allow
 The next phase is to allow for multiple comparisons. Instead of having just one set of assumptions, we want to be able to compare multiple sets of assumptions to the official life expectation. This means we need the ability to add more comparison columns and still be able to adjust the assumptions in each.
 
 The final phase is to extend this comparison to problems beyond life expectancy. The life expectancy problem is characterised by multiple inputs with a single output. Many problems have this structure. We would love the ability to change the number of inputs we are considering as well as the underlying model. 
-
