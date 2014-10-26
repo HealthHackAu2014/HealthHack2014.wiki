@@ -9,7 +9,7 @@ Team Members
 * Jonathan Liono - iOS/Game Magician (jonathan.liono@gmail.com)
 * Shahed Kamal - Data Lord (hahed@inov.io)
 * Andrew Tang - Design Lord (andy@andrewtang.net)
-* Andreas Limberopoulos - Backend/Project Management (me@limbera.com.au)
+* Andreas Limberopoulos - Backend (me@limbera.com.au)
 * Ben Fulcher - Mad Scientist (ben.fulcher@monash.edu)
 * George Youssef - Mad Scientist (george.youssef@monash.edu)
 
