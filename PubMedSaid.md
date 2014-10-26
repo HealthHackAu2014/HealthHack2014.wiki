@@ -2,6 +2,8 @@ Team name & bio
 -----
 Team name: PubMedSaid
 
+Problem presenters are: Presented by Dr Fabian Buske, Quek Xiu Cheng and Kenneth Sabir
+
 Team Members:
 * [**Amanda Wise**](https://au.linkedin.com/pub/amanda-wise/1/271/a52): Project manager, user experience designer at ThoughtWorks.
 * [**Quek Xiu Cheng**](https://www.facebook.com/quekxc): PhD Scholar at Garvan Institute of Medical Research 
@@ -45,7 +47,7 @@ We can easily expand to more databases in the near future.
 Links
 -----
 
-+ Link to [github repository](https://github.com/xiuchengquek/Healthhack2014)
++ Link to [backend repo](https://github.com/xiuchengquek/Healthhack2014) and [frontend visual](https://github.com/Svetixbot/pubmedsaid)
 + Link to [running examples](http://svetixbot.github.io/pubmedsaid/) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
