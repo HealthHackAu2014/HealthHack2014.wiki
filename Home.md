@@ -22,5 +22,5 @@
 + [[VLSCI Bioinformatics Pipeline]]
 + [[Mutation Instability Filter]]
 + [[Epilepsy Case Management]]
-+ [[girror: tracking your emotions and gambling behaviour]]
++ [[GIRROR: tracking your emotions and gambling behaviour]]
 + [[VizMyGrant]]
