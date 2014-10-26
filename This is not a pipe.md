@@ -9,6 +9,11 @@ Developers
 + Ross Anderson ([@evadoross](https://twitter.com/evadoross), [Linkedin](https://au.linkedin.com/pub/ross-anderson/57/ab3/353))
 + Timothy Rice ([@0x7472](https://twitter.com/0x7472))
 
+Problem Owners
+----------
++ [Dr Philippa Griffin](http://pearg.com/researchers/griffinp/)
++ [Dr Bernie Pope](http://www.berniepope.id.au/)
+
 The Problem
 ----------
 
@@ -39,13 +44,14 @@ The approach we had in mind was to write a command shell with the ability to que
 This would be done using threading and message queues, which were not previously employed in Rubra.
 We have finished prototyping Rubra with threads.
 
+
 Application/Relevance
 -------
 
 The work we have completed so far could be used as seed for developing
 a more complete pipeline control solution.
-It would be feasible for a postgraduate student or VLSCI intern to pick up the work
-to date and flesh it out more fully.
+Analysing the problem with the problem owners did help them clarify what the nature of the final solution should be and where efforts should be focused from here.
+
 
 Datasets
 -------
@@ -71,9 +77,16 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+A problem we found was that none of the developers had immense
+strength in the areas required to address all the aspects of the problem.
+We all had at least some experience working over ssh in a Unix environment,
+and two of the developers had some passing familiarity with python,
+but t
+it would have helped to have more python expertise
+and some experience implementing interprocess communication,
+
 
 Future functionality
 --------
 
-What do you want to do next?
+Given the opportunity, we would enjoy being able to continue working
