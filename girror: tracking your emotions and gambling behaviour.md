@@ -43,8 +43,9 @@ Tradeoffs/analysis
 
 Future functionality
 --------
-+ Web client to access data using REST API 
++ Web client
 + Allow modification/addition of survey questions
 + Implement graphs in the iOS client 
++ Implement game in the Android client
 + Better randomness of notification frequency/spacing
 
