@@ -7,7 +7,6 @@ Team Members:
 * [**Quek Xiu Cheng**](https://www.facebook.com/quekxc): PhD Scholar at Garvan Institute of Medical Research 
 * [**Andy Zeng**](http://au.linkedin.com/pub/andy-yiling-zeng/32/a9/b58): Data scientist at ThoughtWorks.
 * [**Chunxiao Lin**](https://www.linkedin.com/in/chunxiaolin): Ex research scientist at Intel.
-* [**Svetlana Filimonova**](https://www.linkedin.com/in/svetlanafilimonova): Dev at ThoughtWorks.
 * [**Manuel Paul Anil Kumar Joseph**](https://www.linkedin.com/pub/manuel-joseph/4/84b/84a): Lead dev at ThoughtWorks.
 
 The Problem
@@ -19,6 +18,8 @@ The Solution
 -----------
 
 A visual search tool biomedical researchers that enables search of PubMed and rank articles by specific biomedical terms, fast!.
+
+[The prototype](http://svetixbot.github.io/pubmedsaid/)
 
 Application/Relevance
 -------
@@ -44,7 +45,7 @@ Links
 -----
 
 + Link to [github repository](https://github.com/xiuchengquek/Healthhack2014)
-+ Link to [running examples](http://example.com) where appropriate
++ Link to [running examples](http://svetixbot.github.io/pubmedsaid/) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
 **You need a video uploaded for us to present at closing!**
