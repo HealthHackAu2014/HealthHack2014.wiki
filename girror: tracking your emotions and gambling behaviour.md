@@ -32,17 +32,15 @@ N/A
 Links
 -----
 
-+ Link to [github repository](http://example.com)
-+ Link to [running examples](http://example.com) where appropriate
-+ Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
-
-**You need a video uploaded for us to present at closing!**
++ iOS source code: https://bitbucket.org/Augusteo/girror
++ Android source code: Link to 
 
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
++ Parse.com backend
++ iOS client
++ Android client
 
 Tradeoffs/analysis
 -----
