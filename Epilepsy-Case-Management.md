@@ -13,29 +13,34 @@ Team name & bio
 The Problem
 ----------
 
-Describe the problem in your own words.
+Clinicians and medical scientists that work with largely qualitative data sets have trouble visualising the data that they have. Currently residing in xlsx files, transforming the data into something that is easier to use is difficult.
 
 The Solution
 -----------
 
-Describe your solution.
+We have moved the data into a database, with Django modelling the data and providing the ability for more data to be added relatively easily.
+
+Ember.js and D3.js are used to turn that data into automatically generated graphs per patient. 
 
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+In particualr, this project gives clinicians the ability to quickly and easily visualise a patient's longitudinal seizure, surgery and medication history. The visuals give a quick view of how medication has changed frequency or severity of seizures experienced.
+
+Further work on this project would involve providing more generic visuals on seizures per patient per medication and dosage level and any other slice and dice of the information that the clinician or medical scientist was looking for.
 
 Datasets
 -------
 
-Links to datasets used.
+Provided by Project owners
 
 
 Links
 -----
 + Link to [github repository](https://github.com/datakid/hh2014-epilepsy/)
 + Link to [clone github repository](https://github.com/datakid/hh2014-epilepsy.git)
-+ Link to [Epilepsy Case Management Demo](http://115.146.95.69:8000/admin/) login demo/demo
++ Link to [Epilepsy Case Management Admin Demo](http://115.146.95.69:8000/admin/) login demo/demo
++ Link to [ECM Front End](http://115.146.95.69:8000/records/patient-list/)
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
 **You need a video uploaded for us to present at closing!**
