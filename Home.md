@@ -15,6 +15,7 @@
 + [[Automated Comparison, Mutation Annotation and Amino Acid Substitutions with CSV Export | https://ccg.garvan.org.au/confluence/display/GOSS/Automated+Comparison%2C+Mutation+Annotation+and+Amino+Acid+Substitutions+with+CSV+Export]]
 + [[Life Expectancy Comparison]]
 + [[PubMedSaid]]
++ [[DNAlyse]]
 
 #### MIGHTY Melbourne teams:
 
