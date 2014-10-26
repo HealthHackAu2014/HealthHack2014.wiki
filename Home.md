@@ -17,7 +17,7 @@
 + [[PubMedSaid]]
 
 #### MIGHTY Melbourne teams:
-     ======
+
 + [[Epilepsy Visualisation Tool]]
 + [[VLSCI Bioinformatics Pipeline]]
 + [[Mutation Instability Filter]]
