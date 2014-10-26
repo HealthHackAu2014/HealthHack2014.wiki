@@ -28,7 +28,7 @@ Application/Relevance
 
 The best way to search for research articles so far is to use google scholar where you can put keywords and it returns you a list of relevant articles. However in some scenarios this does not work at all. 
 
-Imagine a bioinformatics researcher who's got a group of gens in hand and wants to know the related diseases as we as the most relevant articles related to these diseases, he/she may need more awesome platform to do more smarter jobs.
+Imagine a very common scenario in bioinformatics research - researchers can easily obtain a group of gens in hand which is not human readable at all. However they wish to understand it in an efficient way. The information they need include what this group of gens is about and what the related articles are there for them to read. In this case, they may need more awesome platform to do more smarter jobs.
 
 PubMedSaid saves bioinformatics researchers' lives with their special requirement in research. For a group of gens, PubMedSaid can easily find out the best group of terms to describe this group of gens. For every term, the researchers can get a list of articles related to the term according to relevance.
 
