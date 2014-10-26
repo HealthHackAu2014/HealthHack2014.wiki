@@ -45,7 +45,7 @@ Links
 
 + Link to [github repository](https://github.com/panogram/panogram)
 + Link to [Desktop versions (Mac & PC)](https://github.com/panogram/panogram/releases)
-+ Link to [Web App version](https://www.panogram.org/panogram/)
++ Link to [Web App version](http://www.panogram.org/panogram/)
 + Link to [youtube video](http://youtu.be/SOY9mx1irnY)
 
 Tech stack
