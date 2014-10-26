@@ -5,11 +5,11 @@ Team Members
 ----------
 * Bec Martin - Android Wizard (contact@becmartin.com.au)
 * Han D. Phan - Android/DataVis Wizard (han.phan@monash.edu)
-* Andreas Limberopoulos - Backend (me@limbera.com.au)
 * Victor Augusteo - iOS Magician (ugusteo@gmail.com)
 * Jonathan Liono - iOS/Game Magician (jonathan.liono@gmail.com)
 * Shahed Kamal - Data Lord (hahed@inov.io)
-* Andrew Tang - Designer/UI/UX (andy@andrewtang.net)
+* Andrew Tang - Design Lord (andy@andrewtang.net)
+* Andreas Limberopoulos - Backend/Project Management (me@limbera.com.au)
 * Ben Fulcher - Mad Scientist (ben.fulcher@monash.edu)
 * George Youssef - Mad Scientist (george.youssef@monash.edu)
 
@@ -19,15 +19,11 @@ Gambling addiction is a major problem for individual's, families, and society. C
 
 The Solution
 -----------
-We will develop an app that will use pop-up messages to asks patients to complete a short series of questions about emotional state and environmental context. They will also complete a short reaction time game. This will allow researchers to understand the emotional and contextual evolution of gambling behaviours through time. 
+We have developed a suite of apps on both iOS and Android that will uses pop-up messages to asks patients to complete a short series of questions about emotional state and environmental context. They will also complete a short reaction time game. This will allow researchers to understand the emotional and contextual evolution of gambling behaviours through time. 
 
 Application/Relevance
 -------
-This app will allow clinicians to develop personalised treatments that target an individual's unique triggering cues, and will provide information to develop behavioural models that can predict gambling behaviour based on past responses. 
-
-Datasets
--------
-N/A
+These app will allow clinicians to develop personalised treatments that target an individual's unique triggering cues, and will provide information to develop behavioural models that can predict gambling behaviour based on past responses. 
 
 Links
 -----
@@ -45,7 +41,7 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
++
 
 Future functionality
 --------
