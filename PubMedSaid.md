@@ -62,8 +62,9 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
++ MongoDB for holding the raw data  
++ Python for backend processing of MongoDB queries and data from PubMed as well as berkeleybop    
++ D3 for data visualisation
 
 Tradeoffs/analysis
 -----
