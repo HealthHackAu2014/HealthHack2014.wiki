@@ -33,14 +33,14 @@ A visual search tool that allows biomedical researchers to search for their gene
 
 We have now a working prototype displaying related literature and biological information extracted from the following databases
 
-* [Gene Ontologies Cellular Component](http://geneontology.org/page/molecular-function-ontology-guidelines
+* [**Gene Ontologies Cellular Component**](http://geneontology.org/page/molecular-function-ontology-guidelines
 * )
-* [Gene Ontologies Molecular Functions](http://geneontology.org/page/molecular-function-ontology-guidelines
+* [**Gene Ontologies Molecular Functions**](http://geneontology.org/page/molecular-function-ontology-guidelines
 * )
-* [Gene Ontologies Biological Process](http://geneontology.org/page/biological-process-ontology-guidelines)
-* [Wikipedia](http://www.wikipedia.org)
-* [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed)
-* [Diseases Database](www.diseasedatabase.com)
+* [**Gene Ontologies Biological Process**](http://geneontology.org/page/biological-process-ontology-guidelines)
+* [**Wikipedia**](http://www.wikipedia.org)
+* [**Pubmed**](http://www.ncbi.nlm.nih.gov/pubmed)
+* [**Diseases Database**](www.diseasedatabase.com)
 
 
 Application/Relevance
