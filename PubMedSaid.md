@@ -70,7 +70,17 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+What went well:
+* Data processing:
+  * It was clearly divided into four steps so that devs can work on pieces simultaliously 
+  * All the steps were merged and went well for data process successfully
+* Front end visualisation:
+  * We successfully selected the best user interaction interface, the best layout and the best package to make it come true.
+  * Successful front end development
+  * Successful human resource management for front end developer.
+
+what would you have done better:
+  * Currently the data process is based on python script. A more reasonable solution will be running as backend services if there is plenty of time.
 
 Future functionality
 --------
