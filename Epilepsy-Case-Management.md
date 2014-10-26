@@ -14,7 +14,10 @@ The Problem
 ----------
 
 Clinicians and medical scientists that work with largely qualitative data sets have trouble visualising the data that they have. Currently residing in xlsx files, transforming the data into something that is easier to visualise and use is difficult and time consuming. Potentially important conclusions are missed when the data looks like this
+
 ![The Matrix](http://i1-win.softpedia-static.com/screenshots/SP-Matrix-Screensaver_1.png)
+
+(Note: Actual data may differ from image shown)
 
 The Solution
 -----------
@@ -37,7 +40,9 @@ Application/Relevance
 
 In particualr, this project gives clinicians the ability to quickly and easily visualise a patient's longitudinal seizure, surgery and medication history. The visuals give a quick view of how medication has changed frequency or severity of seizures experienced.
 
+![](http://upload.wikimedia.org/wikipedia/en/c/c2/Dhoni_Test_Graph.jpg)
 
+(Note: Actual visualisation may differ from image shown)
 Datasets
 -------
 
