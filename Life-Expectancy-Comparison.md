@@ -1,8 +1,6 @@
 Life Expectancy Comparison
 ============
 
-Use this as a template for your team's page.
-
 Team name & bio
 -----
 
@@ -28,22 +26,6 @@ To adjust for the underestimation, the ABS makes assumptions to about the levels
 But we know that the picture is more complicated than this. Young Aboriginal and Torres Strait Islander men are more likely to be under represented in the Census and their linkage to death records was substantially different from other groups. Additionally, small changes to these assumptions can make large changes to the life expectancy. These changes in assumptions can mean we are currently over estimating the Life Expectancy for Aboriginal and Torres Strait Islanders. A dangerous assumption which can impact critical services which aim to improve Life expectancy. 
 
 There is no tool that simply compares life expectancy given different assumptions in a way that can convince others to change their underlying assumptions. Currently, the life expectancy calculation is done in a laboriously way which doesn't clearly show how a change in one assumption can impact the life expectancy. A tool which does this could impact many lives.
-
------
-Life Expectancy calculations for Aboriginal and Torres Strait Islanders have undergone a large number of changes over recent years. The Australian Bureau of Statistics has undertaken two major linkage projects over the past 2 census collections where Census records are matched to death registrations in order to estimate the under identification of Aboriginal and Torres Strait Islanders in the mortality statistics. The headline life expectancy is sensitive to the variation in these identification parameters.
-
-10.6 year difference
-
-Men 79.7
-Women 83.1
-
-(2011)
-Men 69.1
-Women 73.7
-
-2005 (revised methodology)
-67.5 men
-73.1 women
 
 
 The Solution
@@ -78,7 +60,7 @@ Links
 Tech stack
 ------
 
-Lots of javascript, d3js
+Javascript and d3js for the webpage. Action for the mockup. 
 
 Tradeoffs/analysis
 -----
