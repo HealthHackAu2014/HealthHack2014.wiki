@@ -26,7 +26,13 @@ A visual search tool biomedical researchers that enables search of PubMed and ra
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+The best way to search for research articles so far is to use google scholar where you can put keywords and it returns you a list of relevant articles. However in some scenarios this does not work at all. 
+
+Imagine a bioinformatics researcher who's got a group of gens in hand and wants to know the related diseases as we as the most relevant articles related to these diseases, he/she may need more awesome platform to do more smarter jobs.
+
+PubMedSaid saves bioinformatics researchers' lives with their special requirement in research. For a group of gens, PubMedSaid can easily find out the best group of terms to describe this group of gens. For every term, the researchers can get a list of articles related to the term according to relevance.
+
+This will greatly improve their efficiency in research by helping them to find the related diseases as articles to understand those disease based purely a group of genes which is not human readable at all.
 
 Datasets
 -------
