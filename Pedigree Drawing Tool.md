@@ -22,7 +22,8 @@ A prototype tool which will allow researchers and clinicians to compile pedigree
 - Editable
 - Exportable
 - Stand-alone
-- Multiplatform
+- Multiplatform (Mac & PC)
+- Ready to use now
  
 #### This prototype tool helps you to create a pedigree tree: 
 * male and female entities;
@@ -35,7 +36,9 @@ A prototype tool which will allow researchers and clinicians to compile pedigree
 
 Describe how your project is saving the world.
 
-TBC
+The ability to compile accurate clinician data records will lead to better outcomes for patients.
+An improvement from the base solution of a hand-drawn pedigree diagrams to an editable diagram tool is a marked improvement in terms of time to generate and functionality.
+It can be used to compile pedigree diagrams for any condition and any medical field that requires such diagrams.
 
 Links
 -----
@@ -54,9 +57,8 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+Since we wanted to produce a finalised software application that could be downloaded at the end of the HealthHack and used by researchers right away, Time was of the essence, and we ensured that we could deliver a working solution to meet the direct needs of our problem owner. We were able to achieve all the scope requested by our problem owner. And was able to test for install to Mac and PC.
 
 Future functionality
 --------
-
-What do you want to do next?
+Working on deployment via tablets.
