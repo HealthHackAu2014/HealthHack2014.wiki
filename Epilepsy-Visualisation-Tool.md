@@ -32,8 +32,13 @@ Describe how your project is saving the world.
 
 ## Tech stack
 
-* Tech X
-* Tech Y
+* [Twitter Bootstrap](http://getbootstrap.com/2.3.2/)
+* [MSSqL](http://www.microsoft.com/en-us/server-cloud/products/sql-server/)
+* [Visual Studio Ultimate 2013](http://www.visualstudio.com/)
+* [Flot.js](http://www.flotcharts.org), JavaScript plotting library for jQuery
+* [Jasny Bootstrap](http://jasny.github.io/bootstrap/), JavaScript for file upload components
+* C# 5.0
+* [Team Foundation Server](http://msdn.microsoft.com/en-us/vstudio/ff637362.aspx), collaboration platform
 
 ## Tradeoffs/analysis
 
