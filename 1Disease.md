@@ -7,24 +7,33 @@
 
 **Software Engineers**
 - Venus Izadi
-- Marzi Morova
+- Esther Butcher 
 
 
 ## The Problem
 
-Describe the problem in your own words.
+Scabies is highly prevalent issue amongst Australian Aboriginal communities. Unfortunately, the problem continues to affect thousands of children and adults due to a lack of screenings and treatment. One Disease is an Australian charity that is looking to help eradicate scabies by empowering community based workers to screen and treat for the issue.
+
+An app currently exists to help assist this process. Unfortunately, it requires clinical knowledge and high literacy and numeracy to use, something not community workers possess. Furthermore, the existing app is restricted to one specific disease and is not able to be updated real-time.
 
 ## The Solution
 
-Describe your solution.
+The redesign of the app integrated the following features
+- Location based search
+- New screening UI to capture and document observations catering for low literacy users
+- Ability to add screening modules for other observable diseases
+- Bulk screening to reduce community fatigue and increase efficiency
+- Remote quality control system allowing experts to oversee screening process
 
 ## Application/Relevance
 
-Describe how your project is saving the world.
+Democratising the screening process by making it more accessible
+and giving community control and ownership of the healthcare process.
 
 ## Datasets
 
-Links to datasets used.
+Links to excel files containing patient demographic information.
+Links to image files in future versions
 
 ## Links
 
@@ -35,12 +44,19 @@ You need a video uploaded for us to present at closing!
 
 ## Tech stack
 
-Tech X
-Tech Y
-Tradeoffs/analysis
+The program is currently developed as a prototype so we haven't particularly focused on the implementation details. However, our intention would be to implement the app using a HTML-based framework allowing it to be delivered on all major platforms including both iOS and Android phones. At this stage, we do not feel it is necessary to build as a native app as the performance requirements are not particularly demanding and all features can be achieved in HTML.
 
 ## What went well, what would you have done better?
 
+Good liaison with problem owner.
+Good delegation of tasks and ownership
+Ideas generated were complementary and synergistic
+
 ## Future functionality
 
+Insert education and training material 
+Build image library of clinic signs to facilitate better diagnosis in the future
+Check severity of disease based upon visual criteria
+Translation system plug-in
+Community mapping to identify hotspots in the region for prediction
 What do you want to do next?
