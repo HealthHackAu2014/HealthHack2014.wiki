@@ -35,6 +35,7 @@ Currently the datasets used in the project include:
   * GO-BP
   * GO-MF
 * [Wiki](http://en.wikipedia.org/wiki/Main_Page): where we related articles were downloaded and term frequencies were calculated.
+
 We can easily expand to more databases in the near future.
 
 
