@@ -19,7 +19,7 @@ A user experience designer/researcher who should be at home writing up her Maste
 
 Frontend/backend (Java) developer who should be sleeping now! Founder of researchyo.com and deezey.com
 
-**James Walter**
+**[James Walter](https://www.linkedin.com/pub/james-walter/48/900/853)**
 
 Data vis specialist, Maps/GIS, data analyst.
 
