@@ -30,7 +30,7 @@ Describe how your project is saving the world.
 ## Tech stack
 
 * [Twitter Bootstrap](http://getbootstrap.com/2.3.2/)
-* [MSSqL](http://www.microsoft.com/en-us/server-cloud/products/sql-server/). Access database has to be installed to view the graph.
+* [MSSqL](http://www.microsoft.com/en-us/server-cloud/products/sql-server/) Access database has to be installed to view the graph.
 * [Visual Studio Ultimate 2013](http://www.visualstudio.com/)
 * [Flot.js](http://www.flotcharts.org), JavaScript plotting library for jQuery
 * [Jasny Bootstrap](http://jasny.github.io/bootstrap/), JavaScript for file upload components
