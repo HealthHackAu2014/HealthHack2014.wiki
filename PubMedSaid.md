@@ -44,7 +44,8 @@ Datasets
 -------
 
 Currently the datasets used in the project include:
-* [Desease](http://berkeleybop.org/ontologies/doid.obo)
+* In-house full-text minded data
+* [Disease](http://berkeleybop.org/ontologies/doid.obo)
 * [Go](http://berkeleybop.org/ontologies/go.obo): in which we use three subsets:
   * GO-CC
   * GO-BP
