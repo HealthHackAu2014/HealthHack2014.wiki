@@ -39,8 +39,8 @@ Describe how your project is saving the world.
 
 ## Tradeoffs/analysis
 
-What went well, what would you have done better?
+Communication, might have to use a different coding language in future. Team foundation server caused a huge amount of issues and time was wasted. 
 
 ## Future functionality
 
-What do you want to do next?
+Work further on the project by implementing the upload function so that data can be uploaded to be displayed for clinicians in future. 
