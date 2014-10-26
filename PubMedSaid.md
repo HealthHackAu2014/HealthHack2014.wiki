@@ -85,4 +85,6 @@ what would you have done better:
 Future functionality
 --------
 
-What do you want to do next?
+
+* Visualisation of the comparison between two groups of GeneIDs
+* Refinement of the ranking of terms for each query, as well as the ranking of articles for each term, so that the user can get the most useful information
