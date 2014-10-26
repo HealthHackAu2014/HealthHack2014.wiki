@@ -16,7 +16,7 @@
 + [[Life Expectancy Comparison]]
 + [[PubMedSaid]]
 
-#### Rainy Melbourne teams:
+#### *MIGHTY* Melbourne teams:
 
 + [[Epilepsy Visualisation Tool]]
 + [[VLSCI Bioinformatics Pipeline]]
