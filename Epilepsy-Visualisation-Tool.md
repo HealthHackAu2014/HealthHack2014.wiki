@@ -1,7 +1,7 @@
 # Epilepsy Visualisation Tool
 
 **Team Members**
-- Esther Lim
+- [Esther Lim](https://www.linkedin.com/in/estherjlim)
 - Aleks Bulovic
 - Miguel Sanchez
 - Vincent Guerandel
