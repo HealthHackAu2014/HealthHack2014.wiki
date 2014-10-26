@@ -36,6 +36,7 @@ Currently the datasets used in the project include:
   * GO-BP
   * GO-MF
 * [Wiki](http://en.wikipedia.org/wiki/Main_Page): where we related articles were downloaded and term frequencies were calculated.
+* [PubMed](http://www.nlm.nih.gov/pubs/factsheets/pubmed.html): articles from PubMed were downloaded and term frequencies were calculated. The final search result of the project will be linked back to the relevant articles in PubMed.
 
 We can easily expand to more databases in the near future.
 
