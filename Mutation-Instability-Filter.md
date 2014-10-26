@@ -1,13 +1,15 @@
 MIF
 -----
 
-Problem owner: Charles Galea
+### Problem owner 
+[Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
 
-Team members:  Yuri Feldman,
-               Savant Krishna,
-               Roslyn Lau,
-               Michael Walker,
-               Shiho Takagi.
+### Team members
+* [Yuri Feldman](http://yuri.io/) (Dev)
+* [Savant Krishna](http://www.sksavant.net/)(Dev)
+* [Roslyn Lau](talk2roz@live.com) (UX)
+* [Michael Walker](http://au.linkedin.com/pub/michael-walker/8/a74/8170)(Scientist)
+* [Shiho Takagi](http://au.linkedin.com/pub/shiho-takagi/4/650/531)(Dev)
 
 The Problem
 ----------
