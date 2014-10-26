@@ -45,11 +45,16 @@ The application would have the ability to:
 * Displays mutations in the amino acid sequence in red background
 * Displays the number of mutations 
 
+#### Bulk Upload
+* The user can select more than one file at a time
+* Separate reports containing DNA and Amino acid sequences and mutations are produced for good and bad input files.
+
 Describe how your project is saving the world.
 -------
 
 * Researcher will only have to enter the AB1 file and the wild type SEQ file and the program provides the sequence matching results and location of mutations
 * Researcher no longer has to study the chromatogram as the summary section provides the read quality (overall and per base) which currently requires researcher time and effort
+* Researcher can simultaneously study multiple files using the Bulk upload feature
 * Provides AB1 file analysis with the read quality
 * The AB1 file details can be copied to an excel in user readable form for further analysis
 * Tool displays the global aligned sequence and the best match with mutations in a easy to read format
