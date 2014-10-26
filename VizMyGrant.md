@@ -11,7 +11,7 @@ A Ph.D. student in the life sciences who works on Bioinformatics problems. He ha
 
 A developer with skills around .Net and SQL databases. Also dabbles in chef, nodejs, mongodb, and a few other technologies.
 
-**Irith Williams**
+**[Irith Williams](http://au.linkedin.com/in/irithwilliams) ([@IrithWilliams](https://twitter.com/IrithWilliams))**
 
 A user experience designer/researcher who should be at home writing up her Masters. Manages the LinkedIn group 'Designing for Health in Australia'... come and talk about making healthcare better through design!
 
