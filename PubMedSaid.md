@@ -62,9 +62,10 @@ Links
 Tech stack
 ------
 
-+ MongoDB for holding the raw data  
-+ Python for backend processing of MongoDB queries and data from PubMed as well as berkeleybop    
-+ D3 for data visualisation
++ [MongoDB](http://www.mongodb.org/) for holding the raw data  
++ [Python](https://www.python.org/) for backend processing of MongoDB queries and data from PubMed as well as berkeleybop
++ [JSON](http://json.org/) for data representation 
++ [D3.js](http://d3js.org/) for data visualisation
 
 Tradeoffs/analysis
 -----
