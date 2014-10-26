@@ -28,7 +28,15 @@ Describe how your project is saving the world.
 Datasets
 -------
 
-Links to datasets used.
+Currently the datasets used in the project include:
+* [Desease](http://berkeleybop.org/ontologies/doid.obo)
+* [Go](http://berkeleybop.org/ontologies/go.obo): in which we use three subsets:
+  * GO-CC
+  * GO-BP
+  * GO-MF
+* [Wiki](http://en.wikipedia.org/wiki/Main_Page): where we related articles were downloaded and term frequencies were calculated.
+We can easily expand to more databases in the near future.
+
 
 
 Links
