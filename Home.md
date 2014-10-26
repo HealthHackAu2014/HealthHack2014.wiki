@@ -19,7 +19,7 @@
 #### MIGHTY Melbourne teams:
 
 + [[Epilepsy Visualisation Tool]]
-+ [[VLSCI Bioinformatics Pipeline]]
++ [[This is not a pipe]]
 + [[Mutation Instability Filter]]
 + [[Epilepsy Case Management]]
 + [[GIRROR: tracking your emotions and gambling behaviour]]
