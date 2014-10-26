@@ -69,7 +69,7 @@ What went well, what would you have done better?
 What went well:
 * Clare now have something to take to a conference next month. The product will be used in her talk. 
 * Have a fully functional phase 1 (see future functionality)
-* We worked well together. 
+* We worked well together
 
 
 what didn't go so well:
