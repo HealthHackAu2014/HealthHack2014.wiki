@@ -53,7 +53,7 @@ Links
 
 + [Github repository](https://github.com/LifeExpectancyComparison/lifeexpectancycomparison.github.io)
 + Demo site hosted on [GitHub Pages](http://lifeexpectancycomparison.github.io/)
-+ [Axure Prototype](http://ojyqc4.axshare.com/#c=2)
++ [Axure Prototype](http://ojyqc4.axshare.com/#c=2)(Note, you can select different graphs for men and women)
 + [Youtube video](http://youtu.be/Q9BoCI7rkxc)
 
 Tech stack
