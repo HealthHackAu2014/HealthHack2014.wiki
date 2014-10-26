@@ -1,10 +1,10 @@
 # Epilepsy Visualisation Tool
 
 **Team Members**
-- [Esther Lim](https://www.linkedin.com/in/estherjlim)
+- [Esther Lim](https://www.linkedin.com/in/estherjlim) - [Twitter](https://twitter.com/esther_lim)
 - Aleks Bulovic
 - Miguel Sanchez
-- Vincent Guerandel
+- [Vincent Guerandel](https://twitter.com/gyzmonfishball)
 
 
 ## The Problem
