@@ -68,7 +68,8 @@ Tradeoffs/analysis
 * More time whiteboarding problem
 * better integration of the Django and Ember.js
 * not all team members were knowledgable in all technologies - alternatively, great to have diverse skill sets
-
+* Project Owner's initial data format made it hard for the owner's to visualise just how much could be done
+* Lack of time meant we could only implement broad stroke ideas - potentialities.
 
 Future functionality
 --------
