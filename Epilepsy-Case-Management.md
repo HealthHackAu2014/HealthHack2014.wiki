@@ -19,16 +19,24 @@ Clinicians and medical scientists that work with largely qualitative data sets h
 The Solution
 -----------
 
-We have moved the data into a database, with Django modelling the data and providing the ability for more data to be added relatively easily.
+We have moved the data into a database, with Django modelling the data and providing the ability for more data to be added relatively easily. The Django REST Framework provides an API to the data.
 
-Ember.js and D3.js are used to turn that data into automatically generated graphs per patient. 
+Ember.js and D3.js access that data via the API to generate graphs per patient showing seizures and medication. 
+
+With more time, obvious extentions include: 
+
+* exporting data to csv - per patient, per medication, per surgery type
+* visualisation on medications or surgery types rather than patients 
+* improving the visualisation interface to include adjustable date ranges, inclusion and exclusion of data
+* search - conceivably patient numbers would be very large.
+* Authorization and Authentication - restrict who can login and what they see when they are logged in
+ 
 
 Application/Relevance
 -------
 
 In particualr, this project gives clinicians the ability to quickly and easily visualise a patient's longitudinal seizure, surgery and medication history. The visuals give a quick view of how medication has changed frequency or severity of seizures experienced.
 
-Further work on this project would involve providing more generic visuals on seizures per patient per medication and dosage level and any other slice and dice of the information that the clinician or medical scientist was looking for.
 
 Datasets
 -------
