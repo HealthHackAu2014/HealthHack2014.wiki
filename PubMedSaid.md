@@ -3,7 +3,7 @@ Team name & bio
 Team name: PubMedSaid
 
 Team Members:
-* **Amanda Wise**: Project manager, user experience designer at ThoughtWorks.
+* [**Amanda Wise**](https://au.linkedin.com/pub/amanda-wise/1/271/a52): Project manager, user experience designer at ThoughtWorks.
 * [**Quek Xiu Cheng**](https://www.facebook.com/quekxc): PhD Scholar at Garvan Institute of Medical Research 
 * [**Andy Zeng**](http://au.linkedin.com/pub/andy-yiling-zeng/32/a9/b58): Data scientist at ThoughtWorks.
 * [**Chunxiao Lin**](https://www.linkedin.com/in/chunxiaolin): Ex research scientist at Intel.
