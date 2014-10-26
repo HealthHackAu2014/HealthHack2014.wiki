@@ -3,15 +3,15 @@ _GIRROR_: Tracking your emotions and gambling behaviour
 
 Team Members
 ----------
-* Bec Martin - Android Wizard - (contact@becmartin.com.au) - @justbecausebec
-* Han D. Phan - Android/DataVis Wizard - (han.phan@monash.edu) 
-* Victor Augusteo - iOS Magician - (ugusteo@gmail.com)
-* Jonathan Liono - iOS/Game Magician - (jonathan.liono@gmail.com)
-* Shahed Kamal - Data Lord (hahed@inov.io) - @shahedx7
-* Andrew Tang - Design Lord (andy@andrewtang.net) - @tangandrew
-* Andreas Limberopoulos - Backend (me@limbera.com.au) - @limbera
-* Ben Fulcher - Mad Scientist (ben.fulcher@monash.edu) - @poisontonic
-* George Youssef - Mad Scientist (george.youssef@monash.edu)
+* Bec Martin - @justbecausebec - contact@becmartin.com.au
+* Han D. Phan - han.phan@monash.edu
+* Victor Augusteo - ugusteo@gmail.com
+* Jonathan Liono - jonathan.liono@gmail.com
+* Shahed Kamal - @shahedx7 - hahed@inov.io
+* Andrew Tang - @tangandrew - andy@andrewtang.net 
+* Andreas Limberopoulos - @limbera - me@limbera.com.au
+* Ben Fulcher - @poisontonic - ben.fulcher@monash.edu
+* George Youssef - george.youssef@monash.edu
 
 The Problem
 ----------
