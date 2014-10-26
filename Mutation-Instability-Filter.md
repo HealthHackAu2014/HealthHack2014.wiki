@@ -10,6 +10,7 @@ MIF
 * [Roslyn Lau](talk2roz@live.com) (UX)
 * [Michael Walker](http://au.linkedin.com/pub/michael-walker/8/a74/8170)(Scientist)
 * [Shiho Takagi](http://au.linkedin.com/pub/shiho-takagi/4/650/531) (Dev)
+* [Marguerite Evans-Galea](http://au.linkedin.com/in/margueriteevansgalea) (Scientist)
 
 The Problem
 ----------
