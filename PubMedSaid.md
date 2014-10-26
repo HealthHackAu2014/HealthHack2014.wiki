@@ -25,7 +25,7 @@ Links to datasets used.
 Links
 -----
 
-+ Link to [github repository](http://example.com)
++ Link to [github repository](https://github.com/xiuchengquek/Healthhack2014)
 + Link to [running examples](http://example.com) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
