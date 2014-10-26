@@ -6,16 +6,48 @@ Use this as a template for your team's page.
 Team name & bio
 -----
 
-* Clare Coleman - Problem Owner
-* Belinda Bennetts
-* Rachel Bunder
-* Marzieh Morovatpasand
-
+* [Clare Coleman](http://sydney.edu.au/health-sciences/about/people/profiles/clare.coleman.php) - Problem Owner
+* [Belinda Bennetts](https://www.linkedin.com/in/belindabennetts0419696439)
+* [Rachel Bunder](http://www.researchgate.net/profile/Rachel_Bunder)
+* [Marzieh Morovatpasand](https://www.linkedin.com/in/marziehmorovatpasand)
 
 The Problem
 ----------
 
+The problem: 
+
+The Australian Bureau of Statistics (ABS) perform calculations to find the Life Expectancy of Aboriginal and Torres Strait Islanders. This is an important figure used in the [Closing the Gap](http://www.aihw.gov.au/closingthegap/) initiative which aims to reduce the disadvantages for Aboriginal and Torres Strait Islanders. Currently the life expectancy for all Australian men is 79.7 years and for Australian women it is 83.1 years. For Aboriginal and Torres Strait Islander men the life expectancy is 69.1 years and 73.7 years for women. This is is a 10.6 year difference for men and a 9.4 for women. 
+
+ To perform these calculations the number of Aboriginal and Torres Strait Islanders who have died and their age are needed. This information is collected through death certificate information and through linking incomplete death certificates with census data. 
+
+THIS PARAGRAPH IS A BIT ...
+In both situations the number of Aboriginals and Torres Strait Islanders are underestimated. A death certificates may not identify some one as being Aboriginal or Torres Strait Islander due to lack of information available at time of death. Census data is incomplete due to difficulties in reaching Aboriginal and Torres Strait Islanders and reluctance to be identified as Aboriginal or Torres Strait Islander. It is predicted that the census underestimates the amount of Aboriginal and Torres Straight Island people by 17%.
+
+To adjust for the underestimation, the ABS makes assumptions to . The problem is in these assumptions. From the information found through the death certificate and census linkage information, the ABS says it knows about the following percentages of Aboriginal and Torres Strait Islanders deaths:
+* 82% up to 14 years old
+* 89% from the ages 15 to 59
+* 78% for ages 60+
+
+But we know that the picture is more complicated than this. Young Aboriginal and Torres Strait Islander men are more likely to be under represented and <other statistic>. Additionally, small changes to these assumptions can make large changes to the life expectancy. These changes in assumptions can mean we are currently over estimating the Life Expectancy for Aboriginal and Torres Strait Islanders. A dangerous assumption which can impact critical services which aim to improve Life expectancy. 
+
+There is no tool that simply compares life expectancy given different assumptions in a way that can convince others to change their underlying assumptions. Currently, the life expectancy calculation is done in a laboriously way which doesn't clearly show how a change in one assumption can impact the life expectancy. A tool which does this could impact many lives.
+
+-----
 Life Expectancy calculations for Aboriginal and Torres Strait Islanders have undergone a large number of changes over recent years. The Australian Bureau of Statistics has undertaken two major linkage projects over the past 2 census collections where Census records are matched to death registrations in order to estimate the under identification of Aboriginal and Torres Strait Islanders in the mortality statistics. The headline life expectancy is sensitive to the variation in these identification parameters.
+
+10.6 year difference
+
+Men 79.7
+Women 83.1
+
+(2011)
+Men 69.1
+Women 73.7
+
+2005 (revised methodology)
+67.5 men
+73.1 women
+
 
 The Solution
 -----------
