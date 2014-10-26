@@ -26,13 +26,6 @@ We have moved the data into a database, with Django modelling the data and provi
 
 Ember.js and D3.js access that data via the API to generate graphs per patient showing seizures and medication. 
 
-With more time, obvious extentions include: 
-
-* exporting data to csv - per patient, per medication, per surgery type
-* visualisation on medications or surgery types rather than patients 
-* improving the visualisation interface to include adjustable date ranges, inclusion and exclusion of data
-* search - conceivably patient numbers would be very large.
-* Authorization and Authentication - restrict who can login and what they see when they are logged in
  
 
 Application/Relevance
@@ -71,9 +64,18 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+* Spent more time planning architecture and infrastructure 
+* More time whiteboarding problem
+* better integration of the Django and Ember.js
+* not all team members were knowledgable in all technologies - alternatively, great to have diverse skill sets
+
 
 Future functionality
 --------
 
-What do you want to do next?
+* exporting data to csv - per patient, per medication, per surgery type
+* visualisation on medications or surgery types rather than patients 
+* improving the visualisation interface to include adjustable date ranges, inclusion and exclusion of data
+* search - conceivably patient numbers would be very large.
+* Authorization and Authentication - restrict who can login and what they see when they are logged in
+
