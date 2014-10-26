@@ -86,7 +86,9 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+We applied a design strategy to approach the idea. We aimed to develop an online tool that examined the annual NHMRC funding landscape every year and over time. As we went through the process, we discovered that including temporal analyses was beyond the scope of this weekend. 
+
+Data collection was relatively straight-forward while data cleansing was time-consuming and labour intensive.
 
 Future functionality
 --------
