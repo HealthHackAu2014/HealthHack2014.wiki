@@ -1,4 +1,4 @@
-_girror_: Tracking your emotions and gambling behaviour
+_GIRROR_: Tracking your emotions and gambling behaviour
 ============
 
 Team Members
@@ -33,7 +33,7 @@ Links
 -----
 
 + iOS source code: https://bitbucket.org/Augusteo/girror
-+ Android source code: Link to 
++ Android source code: https://github.com/justbecausebec/Girror
 
 Tech stack
 ------
