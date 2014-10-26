@@ -46,5 +46,5 @@ Future functionality
 + Web client to access data using REST API 
 + Allow modification/addition of survey questions
 + Implement graphs in the iOS client 
-+ Think about an implement a better randomness of notifications 
++ Better randomness of notification frequency/spacing
 
