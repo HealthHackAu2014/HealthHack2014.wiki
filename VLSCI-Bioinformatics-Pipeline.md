@@ -1,6 +1,8 @@
 VLSCI Bioinformatics Pipeline
 ============
 
+![This is not a pipe.](https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg)
+
 Developers
 ----------
 + Timothy Rice
