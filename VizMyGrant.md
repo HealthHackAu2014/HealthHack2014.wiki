@@ -27,12 +27,11 @@ Logistics Analyst at Australia Post.  Specialises in Data Visualisation, Maps/GI
 
 Data science and analytics consultant - specialist in driving optimal solutions in organisational and marketing strategy through intelligent and creative data mining, statistical analysis and customer insight.
 
-**Fred Michna**
+**[Fred Michna](http://au.linkedin.com/pub/fred-michna/32/b3a/751) ([@fredmichna](https://twitter.com/fredmichna))**
 
 I.T for resilient communities researcher.
 Maps, society, environment and participatory technology.
 about.me/fred.michna
-@fredmichna
 
 **[Marguerite Evans-Galea](https://www.linkedin.com/in/margueriteevansgalea) ([@MVEG001](https://twitter.com/MVEG001))**
 
