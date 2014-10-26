@@ -21,7 +21,7 @@ Frontend/backend (Java) developer who should be sleeping now! Founder of researc
 
 **[James Walter](https://www.linkedin.com/pub/james-walter/48/900/853)**
 
-Data vis specialist, Maps/GIS, data analyst.
+Logistics Analyst at Australia Post.  Specialises in Data Visualisation, Maps/GIS, and general Analytics.
 
 **[Aaron McAleese](https://www.linkedin.com/pub/aaron-mcaleese/17/24a/397) ([@kiwiessential](https://twitter.com/kiwintessential))**
 
