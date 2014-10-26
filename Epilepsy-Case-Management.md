@@ -82,3 +82,4 @@ Future functionality
 * search - conceivably patient numbers would be very large.
 * Authorization and Authentication - restrict who can login and what they see when they are logged in
 * because there is an API to the data, anything can be visualised with enough finessing.
+* add more details to models - case notes for patients
