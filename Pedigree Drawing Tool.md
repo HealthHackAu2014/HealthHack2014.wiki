@@ -22,6 +22,7 @@ A prototype tool which will allow researchers and clinicians to compile pedigree
 - Editable
 - Exportable
 - Stand-alone
+- Multiplatform
  
 #### This prototype tool helps you to create a pedigree tree: 
 * male and female entities;
@@ -46,7 +47,9 @@ Links
 Tech stack
 ------
 
-JavaScript
++ [Phenotips](https://github.com/phenotips/phenotips)
++ HTML, CSS, JavaScript
++ [node-webkit](https://github.com/rogerwang/node-webkit)
 
 Tradeoffs/analysis
 -----
