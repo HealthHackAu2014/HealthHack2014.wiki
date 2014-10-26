@@ -4,11 +4,11 @@ Team name: PubMedSaid
 
 Team Members:
 * **Amanda Wise**: Project manager, user experience designer at ThoughtWorks.
-* **Quek Xiu Cheng**: PhD Scholar at Garvan Institute of Medical Research 
+* [**Quek Xiu Cheng**](https://www.facebook.com/quekxc): PhD Scholar at Garvan Institute of Medical Research 
 * [**Andy Zeng**](http://au.linkedin.com/pub/andy-yiling-zeng/32/a9/b58): Data scientist at ThoughtWorks.
 * [**Chunxiao Lin**](https://www.linkedin.com/in/chunxiaolin): Ex research scientist at Intel.
-* **Svetlana Filimonova**: Dev at ThoughtWorks.
-* **Manuel Paul Anil Kumar Joseph**: Lead dev at ThoughtWorks.
+* [**Svetlana Filimonova**](https://www.linkedin.com/in/svetlanafilimonova): Dev at ThoughtWorks.
+* [**Manuel Paul Anil Kumar Joseph**](https://www.linkedin.com/pub/manuel-joseph/4/84b/84a): Lead dev at ThoughtWorks.
 
 The Problem
 ----------
