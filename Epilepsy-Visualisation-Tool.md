@@ -1,9 +1,7 @@
 # Epilepsy Visualisation Tool
 
-**UX Designers**
+**Team Members**
 - Esther Lim
-
-**Software Engineers**
 - Aleks Bulovic
 - Miguel Sanchez
 - Vincent Guerandel
