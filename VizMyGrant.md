@@ -69,7 +69,7 @@ Links
 -----
 
 + Link to [github repository](https://github.com/seenya/HealthHack-ResearchFunding)
-+ Link to [Circles visualisation](https://peaceful-lake-8705.herokuapp.com/) 
++ Link to [Analysis Gateway](https://peaceful-lake-8705.herokuapp.com/) 
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
 **You need a video uploaded for us to present at closing!**
