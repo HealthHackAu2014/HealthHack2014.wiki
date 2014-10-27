@@ -2,7 +2,7 @@ MIF
 -----
 
 ### Problem owner 
-+ [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
+* [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
 
 ### Team members and super powers
 * [Yuri Feldman](http://yuri.io/) (Dev)
