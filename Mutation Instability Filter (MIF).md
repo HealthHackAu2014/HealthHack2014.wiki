@@ -32,6 +32,8 @@ Application / Relevance
 
 Our solution will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for medical treatment.
 
+![Protein 20CJ](http://www.ebi.ac.uk/pdbe-srv/view/images/new/oc/2ocj/2ocj_cbc120.png)
+
 Data sets
 -------
 
