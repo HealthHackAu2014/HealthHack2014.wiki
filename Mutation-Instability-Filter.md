@@ -2,7 +2,7 @@ MIF
 -----
 
 ### Problem owner 
-[Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
++ [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
 
 ### Team members and super powers
 * [Yuri Feldman](http://yuri.io/) (Dev)
@@ -15,7 +15,7 @@ MIF
 The Problem
 ----------
 
-Identifying genetic mutations responsible for familial disease is unnecessarily time-consuming,laborious and expensive. Current approaches typically provide 10-100 candidate genes, and eliminating the false positives requires difficult testing of individual corresponding proteins. Many bioinformaticians lack the technical expertise to streamline this process.
+Identifying genetic mutations responsible for familial disease is unnecessarily time-consuming, laborious and expensive. Current approaches typically provide 10-100 candidate genes, and eliminating the false positives requires difficult testing of individual corresponding proteins. Many bioinformaticians lack the technical expertise to streamline this process.
  
 The Solution
 -----------
@@ -50,7 +50,8 @@ Links
 Tech stack
 ------
 
-+ Written in Ruby
+ Written in Ruby
+
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
 + [FoldX] (http://foldx.crg.es/)
@@ -62,12 +63,12 @@ Tech stack
 + [AUTO-MUTE] (http://proteins.gmu.edu/automute/AUTO-MUTE_Stability_ddG.html)
 
 
-Tradeoffs / analysis
+Trade offs / Analysis
 -----
 
 What went well, what would you have done better?
 
 Future functionality
 --------
-Integrate with other web applications, e.g. Galaxy.
-Identify potential protein targets for drug development.
+* Integrate with other web applications, e.g. Galaxy.
+* Identify potential protein targets for drug development.
