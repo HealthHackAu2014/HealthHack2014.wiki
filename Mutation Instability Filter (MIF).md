@@ -1,6 +1,3 @@
-MIF
------
-
 ### Problem owner 
 * [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
 
@@ -30,7 +27,7 @@ MIF will accept:
 Application / Relevance
 -------
 
-This project will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for medical treatment.
+This project will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for m--edical treatment.
 
 Data sets
 -------
@@ -45,14 +42,14 @@ Links
 + Link to [running examples](http://example.com) where appropriate
 + Link to [youtube video](http://youtu.be/9FPBMUOvRvM?list=PLbgGuZGAyeYXTJHqbZgd29CPSCies1WSR)
 
-**You need a video uploaded for us to present at closing!**
++ LINK TO PRESENTATION SLIDES --PENDING
 
 Tech stack
 ------
 
  Written in Ruby
 
-+ **Databases referenced**
+**Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
 + [FoldX] (http://foldx.crg.es/)
