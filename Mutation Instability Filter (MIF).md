@@ -1,7 +1,6 @@
-### Problem owner 
-* [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist)
+## Team members and super powers
 
-### Team members and super powers
+* [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist & Problem Owner)
 * [Yuri Feldman](http://yuri.io/) (Dev)
 * [Savant Krishna](http://www.sksavant.net/) (Dev)
 * [Roslyn Lau](talk2roz@live.com) (UX)
@@ -10,10 +9,12 @@
 * [Marguerite Evans-Galea](http://au.linkedin.com/in/margueriteevansgalea) (Scientist)
 
 The Problem
-----------
+----
 
-Identifying genetic mutations responsible for familial disease is unnecessarily time-consuming, laborious and expensive. Current approaches typically provide 10-100 candidate genes, and eliminating the false positives requires difficult testing of individual corresponding proteins. Many bioinformaticians lack the technical expertise to streamline this process.
+Identifying genetic mutations responsible for familial disease is unnecessarily time-consuming, laborious and expensive. 
+Current approaches typically provide 10-100 candidate genes, and eliminating the false positives requires difficult testing of individual corresponding proteins. Many bioinformaticians lack the technical expertise to streamline and speed up this process.
  
+
 The Solution
 -----------
 
@@ -27,7 +28,7 @@ MIF will accept:
 Application / Relevance
 -------
 
-This project will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for m--edical treatment.
+Our solution will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for medical treatment.
 
 Data sets
 -------
@@ -52,7 +53,7 @@ Tech stack
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 
-**Protein stability programs**
+**Protein stability algorithms**
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
 + [FoldX] (http://foldx.crg.es/)
 + [Duet] (http://bioinformatics.ca/links_directory/tool/35345/duet)
@@ -66,7 +67,11 @@ Tech stack
 Trade offs / Analysis
 -----
 
-What went well, what would you have done better?
+What went well? 
+
+what would you have done better?
++ More Ruby developers !
++
 
 Future functionality
 --------
