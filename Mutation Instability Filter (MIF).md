@@ -80,5 +80,5 @@ what would you have done better?
 
 Future functionality
 --------
-* Integrate with other web applications, e.g. Galaxy.
+* Integrate with other web applications, e.g. [Galaxy](https://usegalaxy.org/)
 * Identify potential protein targets for drug development.
