@@ -5,7 +5,7 @@
 * [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist & Problem Owner)
 * [Yuri Feldman](http://yuri.io/) (Dev)
 * [Savant Krishna](http://www.sksavant.net/) (Dev)
-* [Roslyn Lau](talk2roz@live.com) (UX)
+* [Roslyn Lau](talk2roz@live.com) (UX Design)
 * [Michael Walker](http://au.linkedin.com/pub/michael-walker/8/a74/8170) (Scientist)
 * [Shiho Takagi](http://au.linkedin.com/pub/shiho-takagi/4/650/531) (Dev)
 * [Marguerite Evans-Galea](http://au.linkedin.com/in/margueriteevansgalea) (Scientist)
@@ -52,7 +52,7 @@ Links
 Tech stack
 ------
 
- Written in Ruby
+ Lovingly crafted in Ruby
 
 ![Ruby on Rails](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJO9svi6pk8d9vVKwFqnlD54pYfaxktijhnH5geTDZaPSxX8G)
 
@@ -85,7 +85,7 @@ _What went well?_
 _What would you have done better?_
 + More Ruby developers to speed up the process of data scraping in early stages of project
 + Going to a whiteboard sooner to understand user flows and processes
-+ More time to develop a hi-fidelity user interface
++ More time to develop a hi-fidelity user interface design
 
 
 
