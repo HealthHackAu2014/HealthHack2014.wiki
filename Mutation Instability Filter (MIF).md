@@ -1,3 +1,4 @@
+![Frataxin](http://pubs.rsc.org/services/images/RSCpubs.ePlatform.Service.FreeContent.ImageService.svc/ImageService/Articleimage/2014/CP/c3cp54055c/c3cp54055c-f1_hi-res.gif)
 ## Team members and super powers
 
 * [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist & Problem Owner)
