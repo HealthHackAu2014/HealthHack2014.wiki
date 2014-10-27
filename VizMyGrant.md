@@ -35,11 +35,13 @@ I.T for resilient communities researcher.
 Maps, society, environment and participatory technology.
 about.me/fred.michna
 
+
 **Problem Owner**
 
 **[Marguerite Evans-Galea](https://www.linkedin.com/in/margueriteevansgalea) ([@MVEG001](https://twitter.com/MVEG001))**
 
 Biomedical researcher developing therapies and biomarkers for neurodegenerative disease. Advocate for science and research, and also the research workforce: examining issues including funding, career structure, peer review, gender equity - all fall into science policy and/or policy for science. Molecular biologist, author, educator and mentor.
+
 
 The Problem
 ----------
