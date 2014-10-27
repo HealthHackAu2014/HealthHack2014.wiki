@@ -19,7 +19,7 @@
 
 + [[Epilepsy Visualisation Tool]]
 + [[This is not a pipe]]
-+ [[Mutation Instability Filter]]
++ [[Mutation-Instability-Filter]]
 + [[Epilepsy Case Management]]
 + [[GIRROR: tracking your emotions and gambling behaviour]]
 + [[VizMyGrant]]
