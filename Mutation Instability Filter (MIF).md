@@ -52,7 +52,7 @@ Tech stack
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 
-**Probability stability programs**
+**Protein stability programs**
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
 + [FoldX] (http://foldx.crg.es/)
 + [Duet] (http://bioinformatics.ca/links_directory/tool/35345/duet)
