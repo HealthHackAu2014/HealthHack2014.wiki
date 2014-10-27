@@ -56,8 +56,13 @@ Tech stack
 + [FoldX] (http://foldx.crg.es/)
 + [Duet] (http://bioinformatics.ca/links_directory/tool/35345/duet)
 + [ERIS] (http://dokhlab.unc.edu/tools/eris/)
++[POPMusic] (http://dezyme.com/login)
++[CUPSAT] (http://cupsat.tu-bs.de/)
++[iMutant] (http://gpcr2.biocomp.unibo.it/cgi/predictors/I-Mutant3.0/I-Mutant3.0.cgi)
++[AUTO-MUTE] (http://proteins.gmu.edu/automute/AUTO-MUTE_Stability_ddG.html)
 
-Tradeoffs/analysis
+
+Tradeoffs / analysis
 -----
 
 What went well, what would you have done better?
