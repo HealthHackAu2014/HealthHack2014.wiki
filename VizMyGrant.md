@@ -1,9 +1,9 @@
 [VizMyGrant](https://viz-my-grant.shinyapps.io/view/)
 ============
 
-People:
+## **The Team**
 
-Developers
+**Developers**
 
 **[Scott Ritchie](http://au.linkedin.com/pub/scott-ritchie/33/993/612) ([@sritchie73] (https://twitter.com/sritchie73))**
 
