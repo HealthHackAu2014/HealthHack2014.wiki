@@ -1,4 +1,5 @@
 ![Frataxin](http://pubs.rsc.org/services/images/RSCpubs.ePlatform.Service.FreeContent.ImageService.svc/ImageService/Articleimage/2014/CP/c3cp54055c/c3cp54055c-f1_hi-res.gif)
+
 ## Team members and super powers
 
 * [Charles Galea](http://au.linkedin.com/pub/charles-galea/7/803/b) (Scientist & Problem Owner)
@@ -50,7 +51,7 @@ Tech stack
 ------
 
  Written in Ruby
-
+![Ruby on Rails](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJO9svi6pk8d9vVKwFqnlD54pYfaxktijhnH5geTDZaPSxX8G)
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 
