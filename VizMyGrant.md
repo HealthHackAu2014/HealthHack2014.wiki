@@ -35,7 +35,7 @@ I.T for resilient communities researcher.
 Maps, society, environment and participatory technology.
 about.me/fred.michna
 
-Problem Owner
+**Problem Owner**
 
 **[Marguerite Evans-Galea](https://www.linkedin.com/in/margueriteevansgalea) ([@MVEG001](https://twitter.com/MVEG001))**
 
