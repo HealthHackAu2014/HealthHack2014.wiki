@@ -75,14 +75,14 @@ Tech stack
 Trade offs / Analysis
 -----
 
-What went well? 
+_What went well?_ 
 + Nice pre-defined data set 
 + Clear objective with examples of outputs at each stage of user flow supplied by Charles 
 + Good blend of complementary strengths across team. Team members tended to gravitate toward their niches.
-+ iStable had the optionality to grab results from other similar databases (PopMusic, CUPSTAT, iMutuant, AutoMutant and itself) for the one search input. 
++ iStable had the optionality to grab results from other similar protein stability algorithm programs (PopMusic, CUPSTAT, iMutuant, AutoMutant and itself) for the one search input. 
 + Problem could be broken down into several processing stages that could be worked on independently of each other. 
 
-what would you have done better?
+_What would you have done better?_
 + More Ruby developers to speed up the process of data scraping in early stages of project
 + Going to a whiteboard sooner to understand user flows and processes
 + More time to develop a hi-fidelity user interface
