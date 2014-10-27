@@ -51,7 +51,10 @@ Tech stack
 ------
 
  Written in Ruby
+
 ![Ruby on Rails](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJO9svi6pk8d9vVKwFqnlD54pYfaxktijhnH5geTDZaPSxX8G)
+
+
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
 
