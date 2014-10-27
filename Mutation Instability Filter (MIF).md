@@ -32,7 +32,7 @@ Application / Relevance
 
 Our solution will decimate the time and cost associated with identifying harmful genetic mutations. It will reduce the number of typically 100+ proteins that must be tested for harmful changes to a mere handful (2-3), greatly expediting research into genetic disease. As it identifies the protein structure responsible, it also indicates potential drug targets for medical treatment.
 
-![Protein 20CJ](http://www.rsc.org/images/b703195e-250-for-tridion_tcm18-86598.jpg)
+
 
 Data sets
 -------
@@ -59,7 +59,6 @@ Tech stack
 
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
-![Protein 20CJ](http://www.pnas.org/content/97/16/8932/F2.large.jpg)
 
 **Protein stability algorithms**
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
@@ -71,6 +70,7 @@ Tech stack
 + [iMutant] (http://gpcr2.biocomp.unibo.it/cgi/predictors/I-Mutant3.0/I-Mutant3.0.cgi)
 + [AUTO-MUTE] (http://proteins.gmu.edu/automute/AUTO-MUTE_Stability_ddG.html)
 
+![Protein 20CJ](http://www.rsc.org/images/b703195e-250-for-tridion_tcm18-86598.jpg)
 
 Trade offs / Analysis
 -----
@@ -79,9 +79,11 @@ What went well?
 
 what would you have done better?
 + More Ruby developers !
-+
+
 
 Future functionality
 --------
 * Integrate with other web applications, e.g. [Galaxy](https://usegalaxy.org/)
 * Identify potential protein targets for drug development.
+
+![Protein 20CJ](http://www.biochemj.org/bj/397/0047/bj3970047f05.gif)
