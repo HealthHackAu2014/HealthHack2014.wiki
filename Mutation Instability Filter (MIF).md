@@ -57,6 +57,7 @@ Tech stack
 
 **Databases referenced**
 + [RCSB Protein Data Bank] (http://www.rcsb.org/pdb/home/home.do)
+![Protein 20CJ](http://upload.wikimedia.org/wikipedia/commons/4/47/PDB_2ocj_EBI.jpg)
 
 **Protein stability algorithms**
 + [iStable] (http://predictor.nchu.edu.tw/istable/)
