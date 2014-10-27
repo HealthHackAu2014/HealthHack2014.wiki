@@ -51,7 +51,7 @@ As an individual researcher or an organisation, such a tool would allow you to w
 The Solution
 -----------
 
-VizMyGrant is an online tool that enables the user to easily visualise the annual National Health & Medical Research Funding allocation and trends based on publicly available data. 
+VizMyGrant is an interactive online tool that enables the user to easily visualise the annual National Health & Medical Research Funding allocation and trends based on publicly available data. 
 
 Application/Relevance
 -------
@@ -86,10 +86,10 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-We applied a design strategies for analysis and synthesis to approach the idea. Our original aim was to develop an online tool that examined the annual NHMRC funding landscape every year and over time. As we went through the process, we discovered that including temporal analyses was beyond the scope of this weekend. 
+We applied design strategies for analysis and synthesis to approach the idea. Our original aim was to develop an online tool that examined the annual National Health and Medical Research Council (NHMRC) funding landscape every year and over time. As we went through the process, we discovered that including temporal analyses was beyond the scope of this weekend. 
 
-Data collection was relatively straight-forward while data cleansing was time-consuming and labour intensive.
-During our analysis we realised that we needed to devote resources to a functioning backend and data architecture, this gave us limited scope for refining visual treatment and interactivity. As a consequence we decided to limit the visualisation data to 2014 data sets.
+Data collection was relatively straight-forward while data cleansing was time-consuming and labour-intensive.
+During our analysis we realised that we needed to devote resources to a functioning back-end and data architecture, this gave us limited scope for refining visual treatment and interactivity. As a consequence we decided to limit the visualisation data to 2014 data sets.
 
 We arrived at a mixed technology solution in order to take advantage of each individual's skill sets. This has meant that the end solution is hosted across different cloud providers and we bring it together through a project dashboard. This means that the maintenance team need a very diverse range of skills, it might make sense to rationalise this in the future.
 
