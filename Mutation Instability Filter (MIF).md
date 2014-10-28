@@ -96,6 +96,6 @@ Future functionality
 
 ![Protein 20CJ](http://www.biochemj.org/bj/397/0047/bj3970047f05.gif)
 
-**Copyright**
+## Copyright
 
 Mutation Instability Filter or MIF 2014-2015. Excerpts, code and links may be used, provided that full and clear credit is given to the Mutation Instability Filter or MIF team (Charles Galea, Yuri Feldman, Roslyn Lau, Michael Walker, Savant Krishna, Shiho Takagi and Marguerite Evans-Galea) and Mutation Instability Filter or MIF with appropriate and specific direction to the original content.
