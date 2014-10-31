@@ -14,6 +14,9 @@ The Problem
 
 A frequent task in clinical genetics and genetics research is the tracking of clinical features through patient families and linking them to genetic variants. This is frequently conducted through pedigree drawings (family trees). Unfortunately, due to the lack of easy-to-use pedigree drawing programs, this is usually done manually on a piece of paper. This makes pedigree drawings difficult to edit, manipulate and also precludes any computational analysis. For example, you cannot click on an individual in a paper-drawn pedigree to open the associated database record.
 
+The Phenotips Project has a nice pedigree drawing tool, but its not freestanding. The Phenotips Team has been planning to make it freestanding, there is already an open issue on their Github page: https://github.com/phenotips/phenotips/issues/841 . I have contacted the Phenotips Team and they would be pleased if we could help them with this task. They will participate remotely and answer questions
+etc.
+
 The Solution
 -----------
 
